@@ -3,21 +3,21 @@
 [Installation](Installation)
 
 Analysis
-* [How to track a sound](How_to_track_a_sound)
-* [How to track a folder](How_to_track_a_folder)
+* [How to track a sound](How-to-track-a-sound)
+* [How to track a folder](How-to-track-a-folder)
 * [Settings](Settings)
 
 "Hidden' Functions
-* [Data processing](Data_processing)
-* [Chop up long sound files](Chop_up_long_sound_files)
+* [Data processing](Data-processing)
+* [Chop up long sound files](Chop-up-long-sound-files)
 
 Data Outputs
 * [Plots](Plots)
-* [Output files](Output_files)
+* [Output files](Output-files)
 
 Details
-* [Formant tracking and selection](Formant_tracking_and_selection)
+* [Formant tracking and selection](Formant-tracking-and-selection)
 * [Modeling](Modeling)
-* [Selecting the winner](Selecting_the_winner)
+* [Selecting the winner](Selecting-the-winner)
 * [Bugs](Bugs)
 
