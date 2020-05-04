@@ -1,10 +1,10 @@
 A couple of functions are offered to help summarize the data generated when you analyze a folder. 
 
 
-### Aggregate
+## Aggregate
 
 explain.
 
-### Get coefficients
+## Get coefficients
 
 explain.
