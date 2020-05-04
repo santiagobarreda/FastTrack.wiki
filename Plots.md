@@ -1,0 +1,1 @@
+ - explain final and comparison images. 
