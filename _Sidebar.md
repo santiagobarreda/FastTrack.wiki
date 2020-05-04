@@ -14,3 +14,8 @@ Analysis
 Data Outputs
 * [Plots](Plots)
 * [Output files](Output_files)
+
+Details
+* [Formant tracking and selection](Formant_tracking_and_selection)
+* [Modeling](Modeling)
+* [Selecting the winner](Selecting_the_winner)
