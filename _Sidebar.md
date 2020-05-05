@@ -2,7 +2,7 @@
 [Overview](Overview)  
 [Installation](Installation)  
 
-Analysis  
+Analysis
 * [How to track a sound](How-to-track-a-sound)
 * [How to track a folder](How-to-track-a-folder)
 * [Settings](Settings)
