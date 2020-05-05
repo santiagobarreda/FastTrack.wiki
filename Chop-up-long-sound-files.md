@@ -1,3 +1,1 @@
-Many people work with long sound files that they have annotated with textgrid files. If you select a sound and the textgrid file...
-
-table.
+---
