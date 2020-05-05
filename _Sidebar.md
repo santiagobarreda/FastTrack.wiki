@@ -8,7 +8,7 @@ Analysis
 * [Settings](Settings)
 
 Other Functions
-* [Editing Tracks](Editing-tracksg)
+* [Editing Tracks](Editing-tracks)
 * [Data processing](Data-processing)
 * [Chop up long sound files](Chop-up-long-sound-files)
 
