@@ -1,14 +1,14 @@
-After installation, make sure you set up the default working directory, and change any settings you want, in the 'settings.txt' file in the main FastTrack folder. Make sure there are no trailing spaces and that everything is spelled correctly.  
+After installation, make sure you set up the default working directory, and change any settings you want, in the 'settings.txt' file in the main Fast Track folder. Make sure there are no trailing spaces and that everything is spelled correctly.  
 
   * Most settings can be overridden by the individual function calls. Also, some settings (such as working directory) are remembered across uses. 
 
-  * Settings can also be changed by using the "Change settings..." button, or just changing the appropriate line in the settings text file found in the FastTrack directory.
+  * Settings can also be changed by using the "Change settings..." button, or just changing the appropriate line in the settings text file found in the Fast Track directory.
 
 
 ## Settings in the settings.txt file
 
 #### Default working folder
-The functions will write output to this folder. For the folder analysis option, FastTrack will look for sounds to analyze in a subfolder called 'sounds', inside this working folder.
+The functions will write output to this folder. For the folder analysis option, Fast Track will look for sounds to analyze in a subfolder called 'sounds', inside this working folder.
 
 #### Low cutoff frequency
 The lowest analysis frequency that will be considered. Default is 4800 Hz.
