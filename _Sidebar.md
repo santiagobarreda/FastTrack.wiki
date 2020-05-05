@@ -1,8 +1,8 @@
-[Home](Home)
+[Home](Home)  
+[Overview](Overview)  
+[Installation](Installation)  
 
-[Installation](Installation)
-
-Analysis
+Analysis  
 * [How to track a sound](How-to-track-a-sound)
 * [How to track a folder](How-to-track-a-folder)
 * [Settings](Settings)
