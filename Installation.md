@@ -1,4 +1,4 @@
-Place the folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup.praat". This will add buttons that call FastTrack functions to the bottom of your Praat buttons.
+Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup.praat". This will add buttons that call FastTrack functions to the bottom of your Praat buttons.
 
 Installation makes links from buttons in Praat to the script files on your hard drive. This has one big weakness and one big strength:
 
