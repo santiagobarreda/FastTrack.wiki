@@ -18,7 +18,7 @@ Data Outputs
 
 Details
 * [Formant tracking and selection](Formant-tracking-and-selection)
-* [Modeling](Modeling)
+* [Formant modeling and smoothness estimation](Formant-modeling-and-smoothness-estimation)
 * [Selecting the winner](Selecting-the-winner)
 * [Bugs](Bugs)
 
