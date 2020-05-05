@@ -1,4 +1,4 @@
-Below is an example of the kind of plot made by FastTrack. All plots are spectrograms of a sound file, with formant frequencies indicated using points of different colors.
+Below is an example of the kind of plot made by Fast Track. All plots are spectrograms of a sound file, with formant frequencies indicated using points of different colors.
 
 [<p align="center"><img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner.png?raw=true" width=600></p>](https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner.png?raw=true)
 
