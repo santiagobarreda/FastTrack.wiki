@@ -44,9 +44,9 @@ In the final step, the best analyses are collected. Final analyses are determine
 
 If you want to override the automatically-selected analysis, you can do this in one of two ways:
 
-  a. If some alternate analysis is better, update the value in the column marked 'winner' and the columns for F1-F4.
+  1) If some alternate analysis is better, update the value in the column marked 'winner' and the columns for F1-F4.
   
-  b. If no single analysis is very good, a different analysis can be specified for each formant by putting a different number in each column. For example, analysis 10 could be used for F1, F3 and F4, while analysis 15 could be used for F2.
+  2) If no single analysis is very good, a different analysis can be specified for each formant by putting a different number in each column. For example, analysis 10 could be used for F1, F3 and F4, while analysis 15 could be used for F2.
 
 After changing the winners in the winners.csv file, the third step (get winners) must be run again.
 
