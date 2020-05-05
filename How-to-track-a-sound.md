@@ -6,13 +6,13 @@ To analyze a single sound file:
 
   1. Select sound object in Praat. Praat uses 50 ms analysis windows so leave 25 ms on either side of the intervals that you wish to analyze when you cut audio files. 
 
-  2. Select the "FastTrack > Track Sound..." button.
+  2. Select the "Fast Track > Track Sound..." button.
 
   3. Adjust setting or leave defaults, and select 'Ok'.
 
 &nbsp;
 
-Optionally, FastTrack can return (anything saved will go into your working folder):
+Optionally, Fast Track can return (anything saved will go into your working folder):
 
   * A formant object containing the formant tracks.
   
@@ -26,7 +26,7 @@ Optionally, FastTrack can return (anything saved will go into your working folde
 
 After the initial analysis, if desired:
 
-5) Select the output formant object and its corresponding sound file. Select the "FastTrack > Edit tracks (file)..." button.
+5) Select the output formant object and its corresponding sound file. Select the "Fast Track > Edit tracks (file)..." button.
 
 6) Edit the formant object manually, and save updated formant objects, images or CSV files.
 
