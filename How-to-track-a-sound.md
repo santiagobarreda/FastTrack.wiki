@@ -1,5 +1,5 @@
 &nbsp;
-
+    
 Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked, with 25 ms padding on either end. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best there!). 
 
 To analyze a single sound file:
@@ -9,6 +9,8 @@ To analyze a single sound file:
   2. Select the "FastTrack > Track Sound..." button.
 
   3. Adjust setting or leave defaults, and select 'Ok'.
+
+&nbsp;
 
 Optionally, FastTrack can return (anything saved will go into your working folder):
 
@@ -20,6 +22,7 @@ Optionally, FastTrack can return (anything saved will go into your working folde
 
   * A figure will automatically be generated showing either the final analysis or comparing all potential analyses.   
 
+&nbsp;
 
 After the initial analysis, if desired:
 
