@@ -25,32 +25,32 @@ The function outputs the cut sound files, one file for each indicated segmental 
 
 the function also generates a CSV file containing the following information across columns, with one row for each file:
 
-  * file
+  * file - the file number. 
   
-  *  filename	
+  *  filename - the filename of the output file. 	
   
-  *  vowel	
+  *  vowel - the vowel label as indicated in the vowel tier (the indicator is automatically deleted).	
   
-  *  interval	
+  *  interval - the interval number for the vowel. 	
   
-  *  start	
+  *  start - the start of the vowel segment, in seconds. 	
 
-  *  end	
+  *  end - the start of the vowel segment, in seconds. 	
 
-  *  word	
+  *  word - the word the segment is in, according to the label in the word tier.	
 
-  *  word_interval	
+  *  word_interval - the interval number for the word.	
 
-  *  word_start	
+  *  word_start - the start of the word segment, in seconds. 
 
-  *  word_end	
+  *  word_end - the start of the word segment, in seconds. 	
 
-  *  previous_sound	
+  *  previous_sound - the immediately preceding sound ("-" if nothing).	
 
-  *  next_sound	
+  *  next_sound - the immediately following sound ("-" if nothing).	
 
-  *  previous_word	
+  *  previous_word - the immediately preceding word ("-" if nothing).	
 
-  *  next_word
+  *  next_word - the immediately following word ("-" if nothing).	
 
  
