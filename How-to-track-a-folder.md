@@ -8,6 +8,10 @@ Depending on the number of sound files, number of analysis steps, and computer s
 
 The process is divided into three steps to be outlined below. Each steps can be run (or re-run) independently, assuming the previous step has already been run. The default is to run all three steps at once.
 
+## 0. Settings
+
+One thing to consider is that if the folder contains speech from a single person, setting an appropriate (and narrow) range of analysis frequencies greatly increases the probability of finding the correct analysis. In my experience, most errors lead from using cutoff frequencies that are very wrong for the voice being analyzed.  
+
 ## 1. Track formants
 
 This step creates all the candidate analyses and saves them all as formant objects. Outputs are:
