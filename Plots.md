@@ -2,7 +2,7 @@ Below is an example of the kind of plot made by Fast Track. All plots are spectr
 
 [<p align="center"><img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner.png?raw=true" width=600></p>](https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner.png?raw=true)
 
-Filled points indicate observed formant frequencies, hollow points indicate predicted formant frequencies using the linear models. When only a single track is visible that means the model was able to predict formants with good accuracy. Single image files show one analysis, usually the winning or final analysis. 
+Hollow points indicate observed formant frequencies, filed points indicate formant frequencies predicted using the linear models. When only a single track is visible that means the model was able to predict formants with good accuracy. Single image files show one analysis, usually the winning or final analysis. 
 
 Comparison images compare all analyses of a single sound file in a single image. Analyses are ordered top to bottom, left to right in number and increasing cutoff frequency. Information about the actual cutoff frequencies is available in the info files for a folder analysis, or in the info window for analysis of a single sound.
 
