@@ -22,12 +22,12 @@ The number of steps to be considered between the low and high analysis frequenci
 #### Number of coefficients
 The maximum order of predictors for formant contours. The default is 5, meaning predictors are equivalent to a 5th order polynomial.
 
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_1.png?raw=true" width=270>
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_2.png?raw=true" width=270>
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_3.png?raw=true" width=270>
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_4.png?raw=true" width=270>
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_5.png?raw=true" width=270>
-<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_6.png?raw=true" width=270>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_1.png?raw=true" width=260>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_2.png?raw=true" width=260>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_3.png?raw=true" width=260>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_4.png?raw=true" width=260>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_5.png?raw=true" width=260>
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_winner_6.png?raw=true" width=260>
 
 #### Maximum plotting frequency
 Maximum plotting frequency for spectrograms when images are generated.
