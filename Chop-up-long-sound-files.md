@@ -35,15 +35,15 @@ the function also generates a CSV file containing the following information acro
   
   *  _start_ - the start of the vowel segment, in seconds. 	
 
-  *  _end_ - the start of the vowel segment, in seconds. 	
+  *  _end_ - the end of the vowel segment, in seconds. 	
 
   *  _word_ - the word the segment is in, according to the label in the word tier.	
 
   *  _word_interval_ - the interval number for the word.	
 
-  *  _word_start_ - the start of the word segment, in seconds. 
+  *  _word_start_ - the start of the word, in seconds. 
 
-  *  _word_end_ - the start of the word segment, in seconds. 	
+  *  _word_end_ - the end of the word, in seconds. 	
 
   *  _previous_sound_ - the immediately preceding sound ("-" if nothing).	
 
