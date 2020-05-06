@@ -25,32 +25,32 @@ The function outputs the cut sound files, one file for each indicated segmental 
 
 the function also generates a CSV file containing the following information across columns, with one row for each file:
 
-  * file - the file number. 
+  * _file_ - the file number. 
   
-  *  filename - the filename of the output file. 	
+  *  _filename_ - the filename of the output file. 	
   
-  *  vowel - the vowel label as indicated in the vowel tier (the indicator is automatically deleted).	
+  *  _vowel_ - the vowel label as indicated in the vowel tier (the indicator is automatically deleted).	
   
-  *  interval - the interval number for the vowel. 	
+  *  _interval_ - the interval number for the vowel. 	
   
-  *  start - the start of the vowel segment, in seconds. 	
+  *  _start_ - the start of the vowel segment, in seconds. 	
 
-  *  end - the start of the vowel segment, in seconds. 	
+  *  _end_ - the start of the vowel segment, in seconds. 	
 
-  *  word - the word the segment is in, according to the label in the word tier.	
+  *  _word_ - the word the segment is in, according to the label in the word tier.	
 
-  *  word_interval - the interval number for the word.	
+  *  _word_interval_ - the interval number for the word.	
 
-  *  word_start - the start of the word segment, in seconds. 
+  *  _word_start_ - the start of the word segment, in seconds. 
 
-  *  word_end - the start of the word segment, in seconds. 	
+  *  _word_end_ - the start of the word segment, in seconds. 	
 
-  *  previous_sound - the immediately preceding sound ("-" if nothing).	
+  *  _previous_sound_ - the immediately preceding sound ("-" if nothing).	
 
-  *  next_sound - the immediately following sound ("-" if nothing).	
+  *  _next_sound_ - the immediately following sound ("-" if nothing).	
 
-  *  previous_word - the immediately preceding word ("-" if nothing).	
+  *  _previous_word_ - the immediately preceding word ("-" if nothing).	
 
-  *  next_word - the immediately following word ("-" if nothing).	
+  *  _next_word_ - the immediately following word ("-" if nothing).	
 
  
