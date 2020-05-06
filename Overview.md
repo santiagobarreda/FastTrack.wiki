@@ -24,7 +24,6 @@ Images are generated showing the winning analysis, and comparing all candidate a
 ---
 There are multiple ways to fix errors. If another analysis looks better, it can be used instead of the one that was automatically selected. Fast Track also allows for the manual editing of formant tracks.
 
-
 #### How can I manually edit otherwise good track with just one bad section?
 ---
 Normally this is quite tedious. However, by relying on Praat's built in formant editors, analyses that require manual editing can be corrected quickly. 
