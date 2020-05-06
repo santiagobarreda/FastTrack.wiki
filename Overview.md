@@ -7,7 +7,7 @@ Fast Track is meant to address some common problems that arise when tracking for
 #### What analysis parameters should be used for a given sound?
 ---
 Fast track automatically attempts multiple analyses, evaluates them all and returns the winners. This saves the 
-researcher substantial time. Crucially, all of the alternative analyses are saved for easy corrections. 
+researcher substantial time. Also, all of the alternative analyses are saved for easy corrections. 
 
 
 #### How can I verify that my analysis is correct? Especially if I need extremely reliable measurements?
