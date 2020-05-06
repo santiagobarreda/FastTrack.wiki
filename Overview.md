@@ -1,5 +1,5 @@
 
-Linguistic research sometimes relies on having very accurate formant measurements. Further, sometimes our initial attempt at tracking might need modification for several reasons. As a result, the analysis of vowel formant data often runs into the same sorts of problems involving re-doing analysis, data validation, data editing, and so on. 
+Linguistic research sometimes relies on having very accurate formant measurements. Often, our initial attempt at tracking might need modification for several reasons. As a result, the analysis of vowel formant data often runs into the same sorts of problems involving re-doing analysis, data validation, data editing, and so on. 
 
 Fast Track is meant to address some common problems that arise when tracking formants (in no particular order):
 
