@@ -10,6 +10,8 @@ After installation, make sure you set up the default working directory, and chan
 #### Default working folder
 The functions will write output to this folder. For the folder analysis option, Fast Track will look for sounds to analyze in a subfolder called 'sounds', inside this working folder.
 
+By default, files will be written to the Fast Track folder. 
+
 #### Low cutoff frequency
 The lowest analysis frequency that will be considered. Default is 4800 Hz.
 
