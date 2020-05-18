@@ -4,7 +4,7 @@ At the moment, Fast Track focuses on selecting the smoothest tracks by trying to
 
   1) The difference between observed and predicted formant track is found, resulting in residuals.
 
-  2) The median absolute residual is found for each formant, and then the sum of these values is found.
+  2) The mean absolute residual is found for each formant, and then the sum of these values is found across all formants being considered.
 
 The analysis with the minimum error is selected as the winner.
 
