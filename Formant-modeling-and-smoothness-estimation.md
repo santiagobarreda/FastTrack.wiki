@@ -5,7 +5,7 @@ The following process is carried out for each of J formants:
 
   1. Time is normalized so that it goes from 0 to 1. 
 
-  2. Cosine predictors are generated using normalized time. By default up to 5th order predictors are used. this means we can model formant contours faithfully even if they are somewhat wiggly.  
+  2. Cosine predictors are generated using normalized time. By default up to 5th order predictors are used. This means we can model formant contours faithfully even if they are somewhat wiggly.  
 
   3. The formant track is predicted using an OLS regression analysis. 
 
