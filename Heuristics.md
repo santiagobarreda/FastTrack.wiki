@@ -1,0 +1,3 @@
+Heuristics have been added to represent general tendencies that good formant tracks tend to follow. The heuristics greatly increase the accuracy of the tracker. These can be turned on/off in the settings, and the frequency at which the heuristic kicks in. Heuristics are implemented in a very primitive manner: if a rule is broken, a penalty of 10000 is added to the error for the track. This takes the analysis out of contention unless all analyses are penalized, and makes it easy to see which analyses were penalized for violating a heuristic.
+
+The heuristics are:
