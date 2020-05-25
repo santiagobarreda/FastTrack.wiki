@@ -7,7 +7,7 @@ Analysis
 * [How to track a folder](How-to-track-a-folder)
 * [Settings](Settings)
 
-Other Functions
+Tools
 * [Editing Tracks](Editing-tracks)
 * [Data processing](Data-processing)
 * [Chop up long sound files](Chop-up-long-sound-files)
