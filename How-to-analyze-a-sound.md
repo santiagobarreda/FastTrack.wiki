@@ -1,6 +1,6 @@
 &nbsp;
     
-Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked, with 25 ms padding on either end. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best there!). 
+Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked, with 25 ms padding on either end. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). 
 
 To analyze a single sound file:
 
