@@ -37,4 +37,4 @@ Analysis time steps, in seconds. Default is 0.002s, meaning that formants are es
 'dct' for discrete cosine transform, 'polynomial' for Chebyshev polynomials (coming soon).
 
 #### Error method
-Right now it only uses the median absolute deviation in residuals, and each formant is weighted equally.  
+Right now it only uses the mean absolute deviation in residuals, and each formant is weighted equally.  
