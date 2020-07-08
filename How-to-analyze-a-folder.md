@@ -6,7 +6,7 @@ Place all files you want to analyze in a subfolder called 'sounds' in the workin
 
 Depending on the number of sound files, number of analysis steps, and computer speed, this process can potentially take a long(ish) time (≈30-45 minutes for 1000 files at 20 steps (analyses) per sound). Also, it can't be interrupted other than by closing Praat (see bugs page).  
 
-The process is divided into three steps to be outlined below. Each steps can be run (or re-run) independently, assuming the previous step has already been run. The default is to run all three steps at once.
+The process is divided into three steps to be outlined below. Each steps can be run (or re-run) independently, assuming the previous step has already been run. The default is to run all three steps at once, however, there is no benefit to doing this. If you have a particularly large amount of data to be analyzed, it may make sense to run the three steps independently even the first time. 
 
 ## 0. Settings
 
