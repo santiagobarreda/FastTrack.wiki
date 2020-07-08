@@ -18,7 +18,7 @@ If your folder contains speech from many people with substantially different for
 
 This step creates all the candidate analyses and saves them all as formant objects. Outputs are:
 
-  * formants: a folder containing Praat formant pbjects representing all candidate analyses for each sound.
+  * formants: a folder containing Praat formant objects representing all candidate analyses for each sound. The naming convention is filename_N, where N is the analysis step number.
 
   * infos: a folder containing text files with information about the analyses being carried out.
 
