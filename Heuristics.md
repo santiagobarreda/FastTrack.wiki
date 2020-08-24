@@ -10,4 +10,6 @@ The heuristics are:
 
 * maximum F4 bandwidth: median F4 bandwidth should not be higher than 900 Hz.
 
-* minimum F3-F2 difference: unless F1 < 450 Hz, F2 and F3 should be at least 500 Hz apart. 
+* rhotic heuristic: if F3 < 2000 Hz, F1 and F2 should be at least 500 Hz apart. 
+
+* minimum F3-F4 difference: if (F4 - F3) < 500 Hz, F1 and F2 should be at least 1500 Hz apart. 
