@@ -1,7 +1,7 @@
 Select the "Fast Track > Track folder..." button. You will be asked to indicate your working directory. This is where Fast Track will find the sound files to analyze, and place all output files.
 &nbsp;
 
-Place all files you want to analyze in a subfolder called 'sounds' in the working directory. Each file should be cut so that it contains only sections meant to be tracked. This is because sections without formants will cause unpredictable errors when trying to determine the best analysis. Praat uses 50 ms analysis windows so leave 25 ms on either side of the intervals that you wish to analyze when you cut audio files.
+Place all files you want to analyze in a subfolder called 'sounds' in the working directory. Each file should be cut so that it contains only sections meant to be tracked. This is because sections without formants will cause unpredictable errors when trying to determine the best analysis. 
 &nbsp;
 
 Depending on the number of sound files, number of analysis steps, and computer speed, this process can potentially take a long(ish) time (≈30-45 minutes for 1000 files at 20 steps (analyses) per sound). Also, it can't be interrupted other than by closing Praat (see bugs page).  
