@@ -1,10 +1,11 @@
 &nbsp;
     
-Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked, with 25 ms padding on either end. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). 
+Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). 
+
 
 To analyze a single sound file:
 
-  1. Select sound object in Praat. Praat uses 50 ms analysis windows so leave 25 ms on either side of the intervals that you wish to analyze when you cut audio files. 
+  1. Select sound object in Praat.  
 
   2. Select the "Fast Track > Track Sound..." button.
 
