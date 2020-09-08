@@ -8,7 +8,7 @@ Analysis
 * [How to analyze folder](How-to-analyze-a-folder)
 * [Settings](Settings)
 
-Tools (Tools)
+[Tools] (Tools)
 
 Data Outputs
 * [Plots](Plots)
