@@ -1,6 +1,6 @@
 &nbsp;
     
-Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). Please see [Preparing-sounds](Preparing-sounds.md) for more information. 
+Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). Please see [preparing-sounds](Preparing-sounds) for more information. 
 
 
 To analyze a single sound file:
