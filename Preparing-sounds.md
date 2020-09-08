@@ -1,1 +1,23 @@
-tmp
+### Each File Should Contain a Single Segment
+
+Fast Track is intended to analyze sound files that contain only a single vowel sound, or vowel nucleus. 
+
+The method used to pick the best analysis assumes that formants exist and are continuous throughout the recording. As a result, Fast Track can also be used to analyze sound files that contain sequences of sonorants and vowels, or potentially other sounds, provided that these feature formants without discontinuities, and that the order of the regression analysis is large enough to adequately represent the movement of the formants in the interval. 
+
+If files feature portions where no formants are to be found, results may be unpredictable and bad, since they will be based on the 'best' formant tracks across sections with no formants.  
+
+### Each File Should Contain a Single Segment
+
+
+A formant analysis can never extend from time 0 to time x (for a sound that is x milliseconds long), because of the length of the window used to carry out an analysis. If the analysis window is 50 ms long, that means that formant estimates will extend from 25 ms (windowlength/2) to x-25 ms. 
+
+
+Fast Track offers a few ways to deal with this. 
+
+
+One thing to keep in mind is that Praat will (somewhat) [secretly use an analysis window that is twice as long as the one you specify] (http://www.fon.hum.uva.nl/praat/manual/Sound__To_Formant__burg____.html):
+
+"Window length (s)
+the effective duration of the analysis window, in seconds. The actual length is twice this value, because Praat uses a Gaussian-like analysis window with sidelobes below -120 dB. For instance, if the Window length is 0.025 seconds, the actual Gaussian window duration is 0.050 seconds."
+
+This means that if use a window length of 25 ms, you are actually using a 50 ms window. 
