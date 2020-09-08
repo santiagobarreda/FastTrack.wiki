@@ -3,6 +3,7 @@
 [Installation](Installation)  
 
 Analysis
+* [Preparing sounds](Preparing-sounds)
 * [How to analyze a sound](How-to-analyze-a-sound)
 * [How to analyze folder](How-to-analyze-a-folder)
 * [Settings](Settings)
