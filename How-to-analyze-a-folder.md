@@ -1,7 +1,7 @@
 Select the "Fast Track > Track folder..." button. You will be asked to indicate your working directory. This is where Fast Track will find the sound files to analyze, and place all output files.
 &nbsp;
 
-Place all files you want to analyze in a subfolder called 'sounds' in the working directory. Each file should be cut so that it contains only sections meant to be tracked. This is because sections without formants will cause unpredictable errors when trying to determine the best analysis. Please see [preparing-sounds](Preparing-sounds) for more information. 
+Place all files you want to analyze in a subfolder called 'sounds' in the working directory. Each file should be cut so that it contains only sections meant to be tracked. This is because sections without formants will cause unpredictable errors when trying to determine the best analysis. Please see [preparing sounds](Preparing-sounds) for more information. 
 
 &nbsp;
 
