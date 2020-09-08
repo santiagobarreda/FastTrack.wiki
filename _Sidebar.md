@@ -10,9 +10,7 @@ Analysis
 
 [Tools](Tools)
 
-Data Outputs
-* [Plots](Plots)
-* [Output files](Output-files)
+[Data Outputs](Data-outputs)
 
 Details
 * [Formant tracking and selection](Formant-tracking-and-selection)
