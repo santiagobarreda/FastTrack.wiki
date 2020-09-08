@@ -12,10 +12,7 @@ Analysis
 
 [Data Outputs](Data-outputs)
 
-Details
-* [Formant tracking and selection](Formant-tracking-and-selection)
-* [Formant modeling and smoothness estimation](Formant-modeling-and-smoothness-estimation)
-* [Selecting the winner](Selecting-the-winner)
-* [Heuristics](Heuristics)
-* [Bugs](Bugs)
+[Technical Details](Technical-details)
+
+[Bugs](Bugs)
 
