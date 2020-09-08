@@ -4,10 +4,10 @@
 
 Analysis
 * [Preparing sounds](Preparing-sounds)
+* [Settings](Settings)
 * [How to analyze a sound](How-to-analyze-a-sound)
 * [How to analyze folder](How-to-analyze-a-folder)
-* [Settings](Settings)
-
+* [Editing Tracks](Editing-tracks)
 [Tools](Tools)
 
 [Data Outputs](Data-outputs)
