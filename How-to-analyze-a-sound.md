@@ -9,7 +9,7 @@ To analyze a single sound file:
 
   2. Select the "Fast Track > Track Sound..." button.
 
-  3. Adjust setting or leave defaults, and select 'Ok'.
+  3. Adjust setting or leave defaults, and select 'Ok' (or 'Apply' to not lose the form).
 
 &nbsp;
 
