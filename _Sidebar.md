@@ -9,9 +9,14 @@ Analysis
 * [Settings](Settings)
 
 Tools
-* [Editing Tracks](Editing-tracks)
+* [Add Buffer](Add-buffer)
+* [Aggregate](Aggregate)
+* [Cut sound files](Cut-sound-files)
+* [Cut long sound files](Chop-long-sound-files)
 * [Data processing](Data-processing)
-* [Chop up long sound files](Chop-up-long-sound-files)
+* [Editing Tracks](Editing-tracks)
+* [Get coefficients](Get-coefficients)
+* [Make TextGrids](Make-TextGrids)
 
 Data Outputs
 * [Plots](Plots)
