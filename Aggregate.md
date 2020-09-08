@@ -7,7 +7,5 @@ This function will aggregate the data in your 'csvs' folder into a single csv fi
 * [Aggregate](Aggregate)
 * [Cut sound files](Cut-sound-files)
 * [Cut long sound files](Chop-long-sound-files)
-* [Data processing](Data-processing)
-* [Editing Tracks](Editing-tracks)
 * [Get coefficients](Get-coefficients)
 * [Make TextGrids](Make-TextGrids)
