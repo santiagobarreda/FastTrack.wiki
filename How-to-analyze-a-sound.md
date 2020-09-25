@@ -1,5 +1,4 @@
 &nbsp;
-
 ### Video Instructions
     
 [![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
