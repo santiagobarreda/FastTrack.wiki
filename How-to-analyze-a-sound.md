@@ -1,8 +1,7 @@
 &nbsp;
 
-![click t watch video](https://imgur.com/Hz3UqFm)
     
-[![Click to view video](https://imgur.com/Hz3UqFm)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
+[![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
 
 
 Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). Please see [preparing sounds](Preparing-sounds) for more information. 
