@@ -5,8 +5,9 @@ Check out the [overview](Overview) for a general description of the problems Fas
 If you're using this and it works for you, let me know! If it doesn't, also let me know! 
 
 
-
-This video shows how Fast Track can help analyze a single vowel sound:
+<br>
+<br>
+As an example, this video shows how Fast Track can help analyze a single vowel sound:
   
 [![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
 
