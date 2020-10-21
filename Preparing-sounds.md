@@ -11,7 +11,7 @@ If files feature portions where no formants are to be found, results may be unpr
 &nbsp;
 ### Praat Window Length Behavior
 
-One thing to keep in mind is that Praat will (somewhat) [secretly use an analysis window that is twice as long as the one you specify] (http://www.fon.hum.uva.nl/praat/manual/Sound__To_Formant__burg____.html):
+One thing to keep in mind is that Praat will ['secretly' use an analysis window that is twice as long as the one you specify](http://www.fon.hum.uva.nl/praat/manual/Sound__To_Formant__burg____.html)
 
 "Window length (s)
 the effective duration of the analysis window, in seconds. The actual length is twice this value, because Praat uses a Gaussian-like analysis window with sidelobes below -120 dB. For instance, if the Window length is 0.025 seconds, the actual Gaussian window duration is 0.050 seconds."
