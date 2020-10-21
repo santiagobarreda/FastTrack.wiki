@@ -46,6 +46,8 @@ In the final step, the best analyses are collected. Final analyses are determine
   * csvs: the CSV files in the 'csv' folder are updated.
   
   * images_winners: a folder containing images of the winning analysis for each sound.
+  
+  * processed_data: the data in the CSV files is aggregated into a single file, and the regression coefficients are collected into another file, and both are placed in this folder.  
 
 ## 4. Fixing Mistakes (optional)
 
