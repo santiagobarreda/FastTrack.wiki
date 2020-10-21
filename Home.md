@@ -9,7 +9,7 @@ If you're using this and it works for you, let me know! If it doesn't, also let 
 
 <br>
 <br>
-As an example, this video shows how Fast Track can help analyze a single vowel sound:
+This video provides a quick overview of the basic functions included in Fast Track:
   
-[![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
+[![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=NaAKJJaPD8Y&t)
 
