@@ -24,6 +24,11 @@ This means that if use a window length of 25 ms, you are actually using a 50 ms 
 
 A formant analysis can never extend from time 0 to time x (for a sound that is x milliseconds long), because of the length of the window used to carry out an analysis. If the analysis window is 50 ms long, that means that formant estimates will extend from 25 ms (windowlength/2) to x-25 ms. 
 
+  For example, say a researcher is interested in tracking the formants in the 100 ms between the green lines. If you extract only that, you will only get formant values between the read lines. However, if you extract from 0 to 150 ms (the whole image), you can actually get formant measurements right up until the green boundaries (the measurements determined to be 'in' the vowel).
+
+![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/bufferdiagram.png?raw=true)
+
+
 Fast Track offers a few ways to deal with this. 
 
 1) Use the [tools in Fast Track](https://github.com/santiagobarreda/FastTrack/wiki/Extract-vowels-using-TextGrids) to pad sound files during extraction from TextGrids. For example, if the vowel sound starts at 325 ms in the recording, the sound is extracted starting at 300 ms. This allows the first formant estimate to be at 325 ms, correspond to beginning of the segment. 
