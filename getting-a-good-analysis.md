@@ -1,4 +1,4 @@
-The most important factor in getting good data is setting appropriate analysis ranges. The range should include the correct analysis and exclude very wrong analyses (as sometimes these can be very wrong, but difficult to distinguish from correct analyses). 
+The most important factor in getting good data is setting appropriate analysis ranges. The range should include the correct analysis and exclude very wrong analyses (as sometimes these can be very wrong, but difficult to distinguish from correct analyses). As a result, it should be wide but not *too* wide. 
 
 The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which you look for formants) depends on:
 
@@ -8,6 +8,6 @@ The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which 
 
 Speaker vocal tract length varies very predictably as a function of talker height across all speakers. This also varies in approximately the same way between men and women. Therefore, all other things being equal, approximately the same ranges are likely appropriate for men and women of the same height: 
 
-<img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png">
+<img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png" width = 75%>
 
 
