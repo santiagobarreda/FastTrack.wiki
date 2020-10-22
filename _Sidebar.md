@@ -1,10 +1,11 @@
 [Home](Home)  
 [Overview](Overview)  
+
 [Installation](Installation)  
+[Settings](Settings)
 
 Analysis
 * [Preparing sounds](Preparing-sounds)
-* [Settings](Settings)
 * [Getting a Good Analysis](getting-a-good-analysis)
 * [How to analyze a sound](How-to-analyze-a-sound)
 * [How to analyze folder](How-to-analyze-a-folder)
