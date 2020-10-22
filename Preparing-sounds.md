@@ -28,7 +28,9 @@ A formant analysis can never extend from time 0 to time x (for a sound that is x
 
 <img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/bufferdiagram.png?raw=true" width = 450 height = 300>
 
-<br>  
+  <br>
+  <br>
+  
   Fast Track offers a few ways to deal with this. 
 
 1) Use the [tools in Fast Track](https://github.com/santiagobarreda/FastTrack/wiki/Extract-vowels-using-TextGrids) to pad sound files during extraction from TextGrids. For example, if the vowel sound starts at 325 ms in the recording, the sound is extracted starting at 300 ms. This allows the first formant estimate to be at 325 ms, correspond to beginning of the segment. 
