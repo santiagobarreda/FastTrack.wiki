@@ -34,7 +34,7 @@ Options can be changed by clicking on 'Fast Track > Change options'. Many settin
 *Error method*: Right now it only uses the mean absolute deviation in residuals, and each formant is weighted equally. This penalizes outliers a little less than using the variance (no clue which is better in general). 
 
 
-  ### Settings
+  ### Heuristics
 
 Heuristics can be turned on/off, and modified with this menu. These heuristics add a penalty to analyses that violate them, thereby making them less likely to be selected. Heuristics are implemented in a very primitive manner: if a rule is broken, a penalty of 10000 is added to the error for the track. This takes the analysis out of contention unless all analyses are penalized, and makes it easy to see which analyses were penalized for violating a heuristic. I will make this better at some point. 
 
@@ -51,3 +51,8 @@ The heuristics are:
 *Rhotic heuristic*: If F3 < 2000 Hz, F1 and F2 should be at least 500 Hz apart.
 
 *F3-F4 proximity heuristic*: If (F4 - F3) < 500 Hz, F1 and F2 should be at least 1500 Hz apart.
+
+
+### CSV Outputs
+
+...
