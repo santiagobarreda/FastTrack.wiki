@@ -11,7 +11,7 @@ These are the (very rough) guidelines given in the menu window for the tracking 
     and younger children. However, there is substantial overlap between categories and variation
     within-category, so that adjustments may be required for individual voices.
 
-These very general guidelines are a starting points based on broad trends. They may work for most voices, however, individual voices may require more attention be paid to the specific ranges. 
+These very general guidelines are reasonable starting points based on broad trends. They may work for most voices, however, individual voices may require more attention be paid to the specific ranges. 
 
 ### Explanation (in progress)
 
