@@ -44,7 +44,7 @@ The outputs are:
 
   * Sound files: wav files named *filename_N*, where N is a four digit number (i.e., 0001, 0002) associated with each vowel. Vowels are numbered sequentially from start to finish and skipped vowels are not numbered. Numbers begin at 0000 for each file.
 
-  * CSV files: Named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds, vowel durations, stress, and more. 
+  * CSV files: Named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds, vowel durations, stress, comments, and more. 
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/segmentationcsv.png?raw=true)
 
