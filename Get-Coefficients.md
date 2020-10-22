@@ -1,3 +1,7 @@
+*[To access the tools, select 'Fast Track > Tools' in Praat.]*
+
+</br>
+
 Information about regression coefficients for each formant for each sound is stored in the info files (in the 'infos' folder). This function collects all these and puts them into a single CSV file. These coefficients are useful for all sorts of reasons, including being useful in modelling average formant trajectories across all speakers and in the automatic classification of speakers and speech sounds.
 
 #### Tools
