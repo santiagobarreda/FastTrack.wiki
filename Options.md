@@ -2,11 +2,11 @@ Options can be changed by clicking on 'Fast Track > Change options'. Many settin
 
   There are three types of settings, edited in different menus. To change between settings menus, change the 'Menu' at the bottom of the options dialog box and then click 'Switch Options' immediately below. The options menus are:
 
-  1) Settings: change the basic function of Fast Track.
+  1) **Settings**: change the basic function of Fast Track.
 
-  2) Heuristics: change the Heuristics used to select the best tracks.
+  2) **Heuristics**: change the Heuristics used to select the best tracks.
 
-  3) CSV output: change the data recorded in the CSV files. 
+  3) **CSV output**: change the data recorded in the CSV files. 
 
 
 ### Settings
