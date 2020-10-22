@@ -8,7 +8,6 @@ The method used to pick the best analysis assumes that formants exist and are co
 If files feature portions where no formants are to be found, results may be unpredictable and bad, since they will be based on the 'best' formant tracks across sections with no formants.  
 
 &nbsp;
-&nbsp;
 ### Praat Window Length Behavior
 
 One thing to keep in mind is that Praat will ['secretly' use an analysis window that is twice as long as the one you specify](http://www.fon.hum.uva.nl/praat/manual/Sound__To_Formant__burg____.html):
@@ -18,7 +17,6 @@ the effective duration of the analysis window, in seconds. The actual length is 
 
 This means that if use a window length of 25 ms, you are actually using a 50 ms window. At the moment Fast Track only uses 25 ms anlyses (50 ms windows), but if this parameter were changed, padding would have to change accordingly.
 
-&nbsp;
 &nbsp;
 ### Buffering Sound Files
 
