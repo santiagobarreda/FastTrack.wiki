@@ -11,7 +11,23 @@ The folder options are:
 
   * Folder: this is the output folder for all vowel files and CSV files. 
 
-All three folders can be the same, or users can use three separate folders for the sake of organization. 
+All three folders can be the same, or users can use three separate folders for the sake of organization.  
+  
 
 The tier options are:
+
+  * Segment tier: Which tier has segmental information? This is mandatory.
+
+  * Word tier: Which tier has word information? This is optional and ignored if equal to 0.
+
+  * Segment tier: Do you want to collect comments from some specific tier? This is optional and ignored if equal to 0.
+
+
+The collection options are:
+
+  * Select stress: Collection of vowels can be limited to those with primary or secondary stress. 
+
+  * Words to skip: Vowels from any words entered here will be skipped (must be an *exact* match). This let's 'frame' words be skipped (e.g., 'the', 'please say').
+
+  * Buffer: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please se [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
 
