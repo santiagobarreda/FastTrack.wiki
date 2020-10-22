@@ -11,8 +11,12 @@ Analysis
 * [Editing Tracks](Editing-tracks)
 
 Tools
-* [Add buffer](Add-buffer)
+* [Aggregate data](Aggregate-data)
+* [Add buffers to sounds](Add-buffer)
+* [Edit Folder](Edit-folder)
 * [Extract vowel sounds](Extract-vowels-using-TextGrids)
+* [Get coefficients](Get-coefficients)
+
 
 <br>
 
