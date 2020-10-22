@@ -1,6 +1,6 @@
 * [Add Buffer](Add-buffer)
 * [Aggregate](Aggregate)
-* [Extract vowels with TextGrids](extract-vowels)
+* [Extract vowels with TextGrids](extract-vowels-with-textgrids)
 * [Cut long sound files](Chop-long-sound-files)
 * [Get coefficients](Get-coefficients)
 * [Make TextGrids](Make-TextGrids)
