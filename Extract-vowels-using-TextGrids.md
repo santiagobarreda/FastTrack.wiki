@@ -4,11 +4,9 @@ This function will automatically extract vowels from a larger sound file based o
 
 
 When the options form is generated a Strings object called "vowels" will be placed into your Praat objects window. This object contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). All segments with labels included in this Strings object will be extracted from the sound. If you only want a subset of vowels, leave only those in the String object before running the function. If you want to extract segments with other labels, add these to the Strings object. 
-    
+<br>      
      
-     
-     
-
+### Options Menu
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/extractvowels.png?raw=true)
 
 ### Options
