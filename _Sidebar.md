@@ -10,7 +10,8 @@ Analysis
 * [How to analyze folder](How-to-analyze-a-folder)
 * [Editing Tracks](Editing-tracks)
 
-[Tools](Tools)
+Tools
+* [Add buffer](Add-buffer)
 
 [Data Outputs](Data-outputs)
 
