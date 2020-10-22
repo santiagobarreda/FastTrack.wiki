@@ -26,8 +26,8 @@ A formant analysis can never extend from time 0 to time x (for a sound that is x
 
 Fast Track offers a few ways to deal with this. 
 
-1) Accept the limited measurements. You analyze what you have, and lose the tracks at the edges of the sounds. Often the people are not interested in measurements at the edges of vowels anyways. 
+1) Use the [tools in Fast Track](https://github.com/santiagobarreda/FastTrack/wiki/Extract-vowels-using-TextGrids) to pad sound files during extraction from TextGrids. For example, if the vowel sound starts at 325 ms in the recording, the sound is extracted starting at 300 ms. This allows the first formant estimate to be at 325 ms, correspond to beginning of the segment. 
 
-2) Use the [tools in Fast Track](https://github.com/santiagobarreda/FastTrack/wiki/Extract-vowels-using-TextGrids) to pad sound files during extraction from TextGrids. For example, if the vowel sound starts at 325 ms in the recording, the sound is extracted starting at 300 ms. This allows the first formant estimate to be at 325 ms, correspond to beginning of the segment. 
+2) Accept the limited measurements. You analyze what you can, and lose the tracks at the very edges of the sounds. These may not be of interest, depending on how the segmentation was done. 
 
-3) Pad sounds with silence after extraction. In some cases users may want measurements right up to the edges of the sound, but may not want to pad with the original context. In these cases, [Fast Track includes a tool](https://github.com/santiagobarreda/FastTrack/wiki/Add-buffer) that allows for a specified amount of silence to be added to a set of sound files in batch. 
+2) Pad sounds with silence after extraction. In some cases users may want measurements right up to the edges of the sound, but may not want to pad with the original context. In these cases, [Fast Track includes a tool](https://github.com/santiagobarreda/FastTrack/wiki/Add-buffer) that allows for a specified amount of silence to be added to a set of sound files in batch. This has the downside of providing an analysis on stimuli that have been modified from their original form. 
