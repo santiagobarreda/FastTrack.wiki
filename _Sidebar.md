@@ -2,7 +2,8 @@
 [Overview](Overview)  
 
 [Installation](Installation)  
-[Settings](Settings)
+
+[Options](Options)
 
 Analysis
 * [Preparing sounds](Preparing-sounds)
