@@ -1,5 +1,20 @@
 The most important factor in getting good data is setting appropriate analysis ranges. The range should include the correct analysis and exclude very wrong analyses (as sometimes these can be very wrong, but difficult to distinguish from correct analyses). As a result, it should be wide but not *too* wide. 
 
+These are the (very rough) guidelines given in the menu window for the tracking functions:
+
+    Appropriate highest and lowest frequencies will vary as a function of talker vocal-tract length
+    which is strongly related to height across all speakers. Talkers can be grouped into broad categories of:
+       tall (>5 foot 8): recommended range 4500-6500 Hz
+       medium (5 foot 8 >  > 5 foot 0): recommended range 5000-7000 Hz
+       short (<5 foot 0) recommended range 5500-7500 Hz
+    These categories correspond roughly to adult males, adult females (and teenagers),
+    and younger children. However, there is substantial overlap between categories and variation
+    within-category, so that adjustments may be required for individual voices.
+
+These very general guidelines are a starting points based on broad trends. They may work for most voices, however, individual voices may require more attention be paid to the specific ranges. 
+
+### Explanation (in progress)
+
 The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which you look for formants) depends on:
 
   * the talker: taller speakers with longer vocal tract produce lower formants overall, and require higher maximum formant settings. 
