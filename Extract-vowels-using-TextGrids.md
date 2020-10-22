@@ -2,3 +2,16 @@ This function will automatically extract vowels from a larger sound file based o
 
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/extractvowels.png?raw=true)
+
+The folder options are:
+
+  * Sound folder: The path to a folder containing wav files. 
+
+  * TextGrid folder: The path to a folder containing TextGrid files. Only wav files with corresponding TextGrid files will be processed. 
+
+  * Folder: this is the output folder for all vowel files and CSV files. 
+
+All three folders can be the same, or users can use three separate folders for the sake of organization. 
+
+The tier options are:
+
