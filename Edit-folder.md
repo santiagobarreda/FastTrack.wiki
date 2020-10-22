@@ -1,3 +1,7 @@
+*[To access the tools, select 'Fast Track > Tools' in Praat.]*
+
+</br>
+
 After a folder analysis has been carried out, this function will let you manually edit any formant tracks that are placed in the "formants_edited" folder created during the analysis. [For more information about manually editing formant tracks please see this page](https://github.com/santiagobarreda/FastTrack/wiki/Editing-tracks).  
    
   <p><br></br></p>
