@@ -8,4 +8,4 @@ After a folder analysis has been carried out, this function collects information
 
   A CSV file will be written to the 'processed_data' subfolder. Each row in the CSV file represents a single sound. Columns are labelled like CXY where X represents formant number and Y represents coefficient number (1 = intercept, 2 = linear, 3 = quadratic, ...). So, C12 is coefficient 2 (the linear term) for F1, and C21 is the first coefficient (the intercept) for F2.
 
-<img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/coefficientdata.png" width = "50%">
+<img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/coefficientdata.png" width = "75%">
