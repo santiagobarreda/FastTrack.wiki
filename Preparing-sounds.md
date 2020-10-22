@@ -28,6 +28,6 @@ Fast Track offers a few ways to deal with this.
 
 1) Accept the limited measurements. You analyze what you have, and lose the tracks at the edges of the sounds. Often the people are not interested in measurements at the edges of vowels anyways. 
 
-2) Use the tools in Fast Track to pad sound files during extraction. Fast Track has several tools that help extract sounds from larger contexts using TextGrids. These can automatically extract sounds with windowlength/2 worth of padding, using the original sound. For example, if the vowel sound originally started at 325 ms, the sound is extracted starting at 300 ms, making that first formant estimate at 325 ms correspond to the point of interest for the researcher.  
+2) Use the [tools in Fast Track](https://github.com/santiagobarreda/FastTrack/wiki/Extract-vowels-using-TextGrids) to pad sound files during extraction from TextGrids. For example, if the vowel sound starts at 325 ms in the recording, the sound is extracted starting at 300 ms. This allows the first formant estimate to be at 325 ms, correspond to beginning of the segment. 
 
-3) Pad sounds with silence. In some cases users may want measurements right up to the edges of the sound, but may not want to pad with the original context. In these cases, Fast Track includes a tool that allows for a specified amount of silence to be added to a set of sound files in batch. 
+3) Pad sounds with silence after extraction. In some cases users may want measurements right up to the edges of the sound, but may not want to pad with the original context. In these cases, [Fast Track includes a tool](https://github.com/santiagobarreda/FastTrack/wiki/Add-buffer) that allows for a specified amount of silence to be added to a set of sound files in batch. 
