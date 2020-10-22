@@ -30,3 +30,15 @@ All three folders can be the same, or users can use three separate folders for t
 
   * **Buffer**: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please se [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
 
+
+### Outputs
+
+The outputs are:
+
+  * Sound files: wav files named *filename_N*, where N is a four digit number (i.e., 0001, 0002) associated with each vowel. Vowels are numbered sequentially from start to finish and skipped vowels are not numbered. 
+
+  * CSV files: named *filename_segmentation_info.csv*. 
+
+
+
+
