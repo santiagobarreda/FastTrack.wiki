@@ -4,7 +4,7 @@ Fast Track collects a lot of information about formant patterns across time. It 
 
   Below are four different presentations of the same data:  
 
-  * top-left: every single measurement, collected every 2 ms (n = >200,000). 
+  * top-left: every single measurement, collected every 2 ms (n >200,000). 
   * top-right: every category mean, for each talker (n = 1668). 
   * bottom-left: every category mean, overall. 
   * bottom-right: average formant values every 10% of duration, averaged across talkers. 
