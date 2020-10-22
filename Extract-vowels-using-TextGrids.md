@@ -36,9 +36,9 @@ All three folders can be the same, or users can use three separate folders for t
 
 The outputs are:
 
-  * Sound files: wav files named *filename_N*, where N is a four digit number (i.e., 0001, 0002) associated with each vowel. Vowels are numbered sequentially from start to finish and skipped vowels are not numbered. 
+  * Sound files: wav files named *filename_N*, where N is a four digit number (i.e., 0001, 0002) associated with each vowel. Vowels are numbered sequentially from start to finish and skipped vowels are not numbered. Numbers begin at 0000 for each file.
 
-  * CSV files: named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds. 
+  * CSV files: Named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds, vowel durations, stress, and more. 
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/segmentationcsv.png?raw=true)
 
