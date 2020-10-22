@@ -35,7 +35,7 @@ All three folders can be the same, or users can use three separate folders for t
 
   * **Words to skip**: Vowels from any words entered here will be skipped (must be an *exact* match). This let's 'frame' words be skipped (e.g., 'the', 'please say').
 
-  * **Buffer**: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please se [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
+  * **Buffer**: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please see [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
 
 
 ### Outputs
