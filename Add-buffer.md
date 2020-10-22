@@ -1,6 +1,6 @@
 *[To access the tools, select 'Fast Track > Tools' in Praat.]*
 
-</br>
+[See this page for information about the importance of buffers around sound files.](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds)
 
 This function will pad all of the wav files in a folder with a specified amount of silence. Silence duration should equal one half of the intended analysis window length ([and remember Praat uses a window twice as long as you think](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds)). 
 
