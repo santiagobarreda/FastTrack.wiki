@@ -26,6 +26,7 @@ A formant analysis can never extend from time 0 to time x (for a sound that is x
 
   For example, say a researcher is interested in tracking the formants in the 100 ms between the green lines. If you extract only that, you will only get formant values between the read lines. However, if you extract from 0 to 150 ms (the whole image), you can actually get formant measurements right up until the green boundaries (the measurements determined to be 'in' the vowel).
 
+<img src="https://github.com/santiagobarreda/FastTrack/blob/master/docs/bufferdiagram.png?raw=true" width = 450 height = 300>
 
 
 Fast Track offers a few ways to deal with this. 
