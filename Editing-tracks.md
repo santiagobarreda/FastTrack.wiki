@@ -12,8 +12,6 @@ In either case, the process to edit any single track is described below.
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/editfiles.png?raw=true)
 
-The steps are explained below. 
-
 The general process for editing tracks is as follows:
 
   1) You enter the loop. You will see a spectrogram of the sound and the corresponding analysis. You are asked: is the tracking acceptable? If yes, click *finish* and the loop exits. If it needs editing, click *Edit* and proceed to step 2. In the example above, some F3 measurements are noisy and unreliable.   
