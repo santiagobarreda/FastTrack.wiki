@@ -1,4 +1,7 @@
-<br>
+<br/>
+
+**To access the tools, select 'Fast Track > Tools' in Praat.**
+
 
 Fast Track collects a lot of information about formant patterns across time. It may be too much for some purposes. After a folder analysis is carried out, this function will aggregate formant information from all files into a single CSV files. Calculating average values from the many small measurements makes it way more likely that these will be reliable, and allows for many different presentations of the same data without having to re-measure anything.
 
