@@ -13,6 +13,19 @@ These are the (very rough) guidelines given in the menu window for the tracking 
 
 These very general guidelines are reasonable starting points based on broad trends. They may work for most voices, however, individual voices may require more attention be paid to the specific ranges. 
 
+### Tips 
+
+  * if you have lots of data for each speaker, may as well analyze each speaker in a different folder. This means you can specify analysis ranges that are appropriate for that speaker. 
+ 
+  * if you need to mix speakers, you can try to group them approximately into broad size categories as suggested above. 
+
+  * if analyses are often wrong and also often one of the first considered, your ranges need to be increased. 
+
+  * conversely, if analyses are often wrong and also often one of the last considered, your ranges need to be decreased. 
+
+
+
+
 ### Explanation (in progress)
 
 The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which you look for formants) depends on:
