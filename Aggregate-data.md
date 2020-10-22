@@ -8,9 +8,8 @@ Fast Track collects a lot of information about formant patterns across time. It 
   * top-right: every category mean, for each talker (n = 1668). 
   * bottom-left: every category mean, overall. 
   * bottom-right: average formant values every 10% of duration, averaged across talkers. 
-  
-  
-  ![](https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/aggregatedata.png)
+
+<img src="https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/aggregatedata.png" width="700" height="620">
 
 ### Use
 
