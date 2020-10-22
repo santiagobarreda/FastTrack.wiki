@@ -12,6 +12,7 @@ Analysis
 
 Tools
 * [Add buffer](Add-buffer)
+* [Extract vowel sounds](Extract-vowels-using-TextGrids)
 
 <br>
 
