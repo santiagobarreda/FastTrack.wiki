@@ -1,5 +1,13 @@
 This function will automatically extract vowels from a larger sound file based on information in TextGrids. It can do this for one file or for an entire folder of files at once. To use this, go to "Fast Track > Tools" in Praat, and then select the option to "Extract vowels with TextGrids. The following menu will pop up. 
 
+### Before closing the options menu (this is important)
+
+
+When the options form is generated a Strings object called "vowels" will be placed into your Praat objects window. This object contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). All segments with labels included in this Strings object will be extracted from the sound. If you only want a subset of vowels, leave only those in the String object before running the function. If you want to extract segments with other labels, add these to the Strings object. 
+    
+     
+     
+     
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/extractvowels.png?raw=true)
 
