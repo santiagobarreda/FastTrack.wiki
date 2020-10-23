@@ -44,9 +44,9 @@ The plot on the right ([based on data available here](https://www.cdc.gov/nchs/d
       
 The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
 
-* large: about half of adult males, and a small amount of adult woman and teenagers.
+* large: about half of adult males and older male teens, and a small amount of adult females and teenagers.
 
-* medium: most adult females and teenagers.
+* medium: most adult females and teens, and younger male teenagers.
 
 * small: younger, pre-pubescent children.
 
