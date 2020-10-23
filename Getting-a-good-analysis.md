@@ -35,7 +35,7 @@ The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which 
   
   * the vowel category: vowels with higher F3 and F4 frequencies (high front vowels) will require higher maximum formant settings.
 
-Speaker vocal tract length varies very predictably (but noisily) as a function of talker height across all speakers. This also varies in approximately the same way between men and women as seen on the left below ([from this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824129/)). As a result, all other things being equal, approximately the same analysis ranges are likely appropriate for men and women of the same height. 
+Speaker vocal tract length varies very predictably (but noisily) as a function of talker height across all speakers. This also varies in approximately the same way between men (circles) and women (crosses) as seen on the left below ([from this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824129/)). As a result, all other things being equal, approximately the same analysis ranges are likely appropriate for men and women of the same height. 
 
 The plot on the right ([based on data available here](https://www.cdc.gov/nchs/data/series/sr_11/sr11_252.pdf)) shows the average heights of males (blue) and females (red) aged 2-20 years of age, and 2 standard deviations of the distribution about the mean.  
 
@@ -50,7 +50,7 @@ The horizontal lines above correspond to the cutoffs for suggested size groups. 
 
 * small: younger, pre-pubescent children.
 
-I carried out an analysis to see which ranges resulted in the least errors for the men, women and children (aged 10-12) in the [Hillenbrand et al. (1995)](https://homepages.wmich.edu/~hillenbr/Papers/HillenbrandGettyClarkWheeler.pdf) data [described in this paper](https://drive.google.com/file/d/1RP0Lxj6PzCxaPsMQ53QXI0Kk-SwwETUl/view?usp=sharing). The results are presented in the image below
+I carried out an analysis to see which ranges resulted in the least errors for the men, women and children (aged 10-12) in the [Hillenbrand et al. (1995)](https://homepages.wmich.edu/~hillenbr/Papers/HillenbrandGettyClarkWheeler.pdf) data. The analysis is [described in this paper](https://drive.google.com/file/d/1RP0Lxj6PzCxaPsMQ53QXI0Kk-SwwETUl/view?usp=sharing). The results are presented in the image below for (a) men (b) women (c) boys and (d) girls. 
 
 <p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/speakerclasserrors.png" width = 60%></p>
 
