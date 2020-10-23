@@ -39,7 +39,7 @@ Speaker vocal tract length varies very predictably (but noisily) as a function o
 
 The plot on the right ([based on data available here](https://www.cdc.gov/nchs/data/series/sr_11/sr11_252.pdf)) shows the average heights of males (blue) and females (red) aged 2-20 years of age, and 2 standard deviations of the distribution about the mean.  
 
-<p><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png" width = 80% align = "center"></p>
+<p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png" width = 80%></p>
   
       
   The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
@@ -51,7 +51,7 @@ The plot on the right ([based on data available here](https://www.cdc.gov/nchs/d
 * small: younger, pre-pubescent children.
 
 
-<p><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/speakerclasserrors.png" width = 60% align = "center"></p>
+<p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/speakerclasserrors.png" width = 60%></p>
 
 
 
