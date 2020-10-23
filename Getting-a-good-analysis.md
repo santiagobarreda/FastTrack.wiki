@@ -42,7 +42,7 @@ The plot on the right ([based on data available here](https://www.cdc.gov/nchs/d
 <p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png" width = 80%></p>
   
       
-  The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
+The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
 
 * large: about half of adult males, and a small amount of adult woman and teenagers.
 
@@ -50,6 +50,7 @@ The plot on the right ([based on data available here](https://www.cdc.gov/nchs/d
 
 * small: younger, pre-pubescent children.
 
+I carried out an analysis to see which ranges resulted in the least errors for the men, women and children (aged 10-12) in the [Hillenbrand et al. (1995)](https://homepages.wmich.edu/~hillenbr/Papers/HillenbrandGettyClarkWheeler.pdf) data [described in this paper](https://drive.google.com/file/d/1RP0Lxj6PzCxaPsMQ53QXI0Kk-SwwETUl/view?usp=sharing). The results are presented in the image below
 
 <p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/speakerclasserrors.png" width = 60%></p>
 
