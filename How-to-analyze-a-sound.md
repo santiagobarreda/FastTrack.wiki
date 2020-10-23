@@ -34,7 +34,7 @@ Optionally, Fast Track can return (anything saved will go into your working fold
 
 After the initial analysis, if desired:
 
-5) Select the output formant object and its corresponding sound file. Select the "Fast Track > Edit tracks (file)..." button.
+5) Select the output formant object and its corresponding sound file. Select the "Fast Track > Edit tracks (sound)..." button.
 
 6) Edit the formant object manually, and save updated formant objects, images or CSV files.
 
