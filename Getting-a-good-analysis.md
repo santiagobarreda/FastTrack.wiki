@@ -23,6 +23,8 @@ These very general guidelines are reasonable starting points based on broad tren
   * if analyses are often wrong and also often one of the first considered, your ranges need to be increased. 
 
   * conversely, if analyses are often wrong and also often one of the last considered, your ranges need to be decreased. 
+  
+  * if the analysis is ignoring good tracks and picking bad tracks, the good tracks may be violating some heuristics. 
 
 
   ### Explanation (in progress)
