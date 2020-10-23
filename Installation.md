@@ -10,7 +10,7 @@ You have two options:
 
   1) Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat buttons.
 
-  2) To change layouts. or if you move the script files, simply run the setup script again. 
+  2) To change layouts, or if you move the script files, simply run the setup script again. 
 
 ### Details
 Installation makes links from buttons in Praat to the script files on your hard drive. This has one big weakness and one big strength:
