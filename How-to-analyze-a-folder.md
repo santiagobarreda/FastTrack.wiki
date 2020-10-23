@@ -11,9 +11,11 @@ The process is divided into three steps to be outlined below. Each steps can be 
 
 ## 0. Settings
 
-One thing to consider is that if the folder contains speech from a single person, setting an appropriate (and narrow) range of analysis frequencies greatly increases the probability of finding the correct analysis. In my experience, most errors lead from using cutoff frequencies that are very wrong for the voice being analyzed.  
+One thing to consider is that if the folder contains speech from a single person, setting an appropriate (and narrow) range of analysis frequencies greatly increases the probability of finding the correct analysis. In my experience, most errors lead from using cutoff frequencies that are very wrong for the voice being analyzed.
 
 If your folder contains speech from many people with substantially different formant ranges (e.g., adult males and children), you may get worse performance for everyone! This is because performance really benefits when the analysis ranges are reasonable for the data being analyzed. 
+
+Please see the section on ['Getting a good analysis'](https://github.com/santiagobarreda/FastTrack/wiki/getting-a-good-analysis) for more information.  
 
 ## 1. Track formants
 
