@@ -1,4 +1,4 @@
-The most important factor in getting good data (other than good recordings) is setting appropriate analysis ranges. The range should include the correct analysis and exclude very wrong analyses (as sometimes these can be difficult to distinguish from correct analyses, as seen below). As a result, it should be wide but not *too* wide. 
+The most important factor in getting good data (other than good recordings) is setting appropriate analysis ranges. The range should include the correct analysis and exclude very wrong analyses (as sometimes these can be difficult to distinguish from correct analyses). As a result, it should be wide but not *too* wide. 
 
 These are the (very rough) guidelines given in the menu window for the tracking functions:
 
@@ -50,10 +50,11 @@ The horizontal lines above correspond to the cutoffs for suggested size groups. 
 
 * small: younger, pre-pubescent children.
 
-I carried out an analysis to see which ranges resulted in the least errors for the men, women and children (aged 10-12) in the [Hillenbrand et al. (1995)](https://homepages.wmich.edu/~hillenbr/Papers/HillenbrandGettyClarkWheeler.pdf) data. The analysis is [described in this paper](https://drive.google.com/file/d/1RP0Lxj6PzCxaPsMQ53QXI0Kk-SwwETUl/view?usp=sharing). The results are presented in the image below for (a) men (b) women (c) boys and (d) girls. 
+I carried out an analysis to see which ranges resulted in the least errors for the men, women and children (aged 10-12) in the [Hillenbrand et al. (1995)](https://homepages.wmich.edu/~hillenbr/Papers/HillenbrandGettyClarkWheeler.pdf) data. The analysis is [described in this paper](https://drive.google.com/file/d/1RP0Lxj6PzCxaPsMQ53QXI0Kk-SwwETUl/view?usp=sharing). The results are presented in the image below for (a) men (b) women (c) boys and (d) girls. (d) Shows a comparison of similar talkers from across categories, and (e) shows the results for four different women. In each case, we see that there can be substantial variation within and across speaker classes, highlighting the need to adjust settings for individual speakers beyond a 'male' 'female' dichotomy. 
 
 <p align = "center"><img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/speakerclasserrors.png" width = 60%></p>
 
+The plot above shows that we can get accurate results with a wide range of analysis frequencies. However, some analysis frequencies primarily introduce large errors into our analyses, which can only need to more mistakes. The suggested guidelines above take into account the ranges than tended to be accurate for different kinds of speakers, while omitting ranges that only tended to increase errors for classes of speakers.  
 
 
    
