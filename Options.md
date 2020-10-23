@@ -55,4 +55,17 @@ The heuristics are:
 
 ### CSV Outputs
 
-...
+Optional data columns that can be written to CSV files:
+
+*Bandwidth*: formant bandwidths for each tracked formant.
+
+*Predictions*: predicted formant frequencies for each tracked formant.
+
+*Pitch*: f0 estimates for each time point.
+
+*Intensity*: intensity estimates for each time point.
+
+*Harmonicity*: harmonicity estimates for each time point.
+
+*Normalized time*: time as a fraction of the span of the formant estimates (first measurement = 0, final measurement = 1).
+
