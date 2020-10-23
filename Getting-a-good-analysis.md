@@ -27,7 +27,7 @@ These very general guidelines are reasonable starting points based on broad tren
   * if the analysis is ignoring good tracks and picking bad tracks, the good tracks may be violating some heuristics. 
 
 
-  ### Explanation (in progress)
+  ### Explanation
 
 The optimal analysis 'Maximum Formant' setting (i.e., the frequency below which you look for formants) depends on:
 
