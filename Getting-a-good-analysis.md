@@ -41,9 +41,9 @@ The plot on the right ([based on data available here](https://www.cdc.gov/nchs/d
 
 <img src = "https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/heightVTL.png" width = 100% align = "center">
   
- <br>  
-    
-The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
+
+      
+  The horizontal lines above correspond to the cutoffs for suggested size groups. As can be seen above, the suggested groups correspond roughly to:
 
 * large: about half of adult males, and a small amount of adult woman and teenagers.
 
