@@ -49,7 +49,7 @@ Below is a comparison of four ways to plot the above track: Just the means (top 
 
 Tracks can also be added to existing plots. Below, 5 vowels have been plotted:
 
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/voweplot.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/vowelplot.png?raw=true" width = 85%></p>
 
 
 ### Data outputs
