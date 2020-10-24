@@ -1,8 +1,12 @@
-&nbsp;
-### Video Instructions
-    
-[![Click to view video](https://i.imgur.com/Hz3UqFm.png)](https://www.youtube.com/watch?v=WUFj2QUtuEs&t)
-
+***
+**[New functionality as of 10/24/2020, please update!!]**
+***
+ 
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_1.png?raw=true" width = 75%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_2.png?raw=true" width = 75%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_3.png?raw=true" width = 75%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_4.png?raw=true" width = 75%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_5.png?raw=true" width = 75%></p>
 
 ### Instructions
 
