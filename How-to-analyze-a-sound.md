@@ -1,24 +1,38 @@
 ***
 **[New functionality as of 10/24/2020, please update!!]**
 ***
- 
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_1.png?raw=true" width = 75%></p>
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_2.png?raw=true" width = 75%></p>
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_3.png?raw=true" width = 75%></p>
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_4.png?raw=true" width = 75%></p>
-<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_5.png?raw=true" width = 75%></p>
 
 ### Instructions
+ 
+  1) Select sound object in Praat.  
+  2) Select the "Fast Track > Track Sound..." button. This will open up a menu and an Editor window for that sound. 
+
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_1.png?raw=true" width = 85%><br></p>
+
+  3) Determine what you want to track (**red arrow**). By default, the section selected in the editor window is analyzed (this requires you to select a part before analysis). The entire sound may also be tracked.  
+
+  4) Determine what you want to write out (**green arrow**). The most useful thing to return are Formant objects, [which allow you to edit formant tracks](https://github.com/santiagobarreda/FastTrack/wiki/Editing-tracks), and Table objects, which allow you to plot your analyses.  
+
+  5) Determine your desired analysis settings and hit 'Ok' or 'Apply' (**blue arrow**). Apply keeps the menu window open for repeated analyses. For more information about analysis settings see [this page](https://github.com/santiagobarreda/FastTrack/wiki/getting-a-good-analysis) and [this page](https://github.com/santiagobarreda/FastTrack/wiki/Options). 
+ 
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_2.png?raw=true" width = 85%></p>
+
+The result is presented in the draw window. Notice that the spectrogram view window is reproduced, and formants are drawn (and estimated) only for the selection. 
+
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_3.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_4.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_5.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_6.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/vowel_tracks.png?raw=true" width = 85%></p>
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/vowelplot.png?raw=true" width = 85%></p>
 
 
-Before analyzing a single sound file make sure the file is cut so that it contains only sections meant to be tracked. Sections without formants will cause unpredictable errors when trying to select the 'best' analysis (since there is not best track when there is no formant). Please see [preparing sounds](Preparing-sounds) for more information. 
+If an entire sound will be analyzed, make sure there are trackable formants across the whole sound. Please see [preparing sounds](Preparing-sounds) for more information. 
 
 
 To analyze a single sound file:
 
-  1. Select sound object in Praat.  
 
-  2. Select the "Fast Track > Track Sound..." button.
 
   3. Adjust setting or leave defaults, and select 'Ok' (or 'Apply' to not lose the form).
 
