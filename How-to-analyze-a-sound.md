@@ -43,7 +43,7 @@ The result is presented in the draw window. Contours are plotted by default, wit
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_6.png?raw=true" width = 85%></p>
 
-Below is a comparison of four ways to plot the above track (left to right): 1) Just the mean 2) All individual points 3) 2 points in time 4) 5 points in time. 
+Below is a comparison of four ways to plot the above track: Just the means (top left), all individual points (top right), across 2 points in time (bottom left), and across 5 points in time (bottom right). 
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/vowel_tracks.png?raw=true" width = 65%></p>
 
@@ -52,32 +52,24 @@ Tracks can also be added to existing plots. Below, 5 vowels have been plotted:
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/voweplot.png?raw=true" width = 85%></p>
 
 
+### Data outputs
 
-### Plotting a formant track
+All outputs are saved to the working directory. Fast Track always saves an image of the analysis (either the final analysis or comparing all potential analyses). Optionally, it can also save:  
 
-To analyze a single sound file:
+  * A *Formant* object containing the winning formant tracks.
 
-
-
-  3. Adjust setting or leave defaults, and select 'Ok' (or 'Apply' to not lose the form).
-
-&nbsp;
-
-Optionally, Fast Track can return (anything saved will go into your working folder):
-
-  * A formant object containing the formant tracks.
+  * *Formant* objects representing all alternate analyses.
   
-  * A table containing formant measurements, predicted formant measurements, formant bandwidths, f0, and intensity measured at each time point. 
+  * A CSV file containing formant measurements, predicted formant measurements, formant bandwidths, f0, and intensity measured at each time point. 
+
+And return into the Praat object window:
+
+  * A *Formant* object containing the winning formant tracks.
+
+  * A *Table* object with the same information as the CV files above.
+
+### Editing Tracks
+
+For information about manually-editing formant tracks [please see this page](https://github.com/santiagobarreda/FastTrack/wiki/Editing-tracks). 
+
   
-  * A CSV file containing the same information as the table.
-
-  * A figure will automatically be generated showing either the final analysis or comparing all potential analyses.   
-
-&nbsp;
-
-After the initial analysis, if desired:
-
-5) Select the output formant object and its corresponding sound file. Select the "Fast Track > Edit tracks (sound)..." button.
-
-6) Edit the formant object manually, and save updated formant objects, images or CSV files.
-
