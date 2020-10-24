@@ -2,7 +2,6 @@
 [Overview](Overview)  
 
 [Installation](Installation)  
-
 [Options](Options)
 
 [Getting a Good Analysis](getting-a-good-analysis)
