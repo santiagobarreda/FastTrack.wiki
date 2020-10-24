@@ -2,9 +2,10 @@
 **[New functionality as of 10/24/2020, please update!!]**
 ***
 
-### Instructions
+### Analyzing a sound
  
-  1) Select sound object in Praat.  
+  1) Select *Sound* object in Praat.  
+
   2) Select the "Fast Track > Track Sound..." button. This will open up a menu and an Editor window for that sound. 
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_1.png?raw=true" width = 85%><br></p>
@@ -20,6 +21,22 @@
 The result is presented in the draw window. Notice that the spectrogram view window is reproduced, and formants are drawn (and estimated) only for the selection. 
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_3.png?raw=true" width = 85%></p>
+
+
+### Plotting a formant track
+
+I want to make a vowel plot from the formant track below:
+
+<p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_3.png?raw=true" width = 85%></p>
+ 
+  1)  Select *Table* object in Praat.  
+
+  2) Select the "Fast Track > Plot formants..." button (**red arrow**). This will open up a menu. 
+
+  3) Select whether you want to add to a plot or make a new one (green arrow). 
+
+  4) Determine your desired settings and hit 'Ok' or 'Apply' (**blue arrow**). Apply keeps the menu window open for more plotting.
+
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_4.png?raw=true" width = 85%></p>
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_5.png?raw=true" width = 85%></p>
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_6.png?raw=true" width = 85%></p>
