@@ -8,11 +8,16 @@ You have two options:
 
 ### To Install
 
-  1) Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat buttons.
+  1) Download the folder containing the required scripts. The simplest way [is to go to this page](https://github.com/santiagobarreda/FastTrack), click on the green button and then select download zip file. This will download a file called "FastTrack-master.zip" to your computer. 
+
+<img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/download.png width = 80%>
+
+  2) Extract the folder from the zip. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat object window.
 
   2) To change layouts, or if you move the script files, simply run the setup script again. 
 
 ### Details
+
 Installation makes links from buttons in Praat to the script files on your hard drive. This has one big weakness and one big strength:
 
 * This means that if the files move the links break and the functions won't work anymore. 
