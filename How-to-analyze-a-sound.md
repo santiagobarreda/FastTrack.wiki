@@ -10,7 +10,7 @@
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_1.png?raw=true" width = 85%><br></p>
 
-  3) Determine what you want to track (**red arrow**). By default, the section selected in the editor window is analyzed (this requires you to select a part before analysis). The entire sound may also be tracked. If an entire sound will be analyzed, make sure there are trackable formants across the whole sound. Please see [preparing sounds](Preparing-sounds) for more information. 
+  3) Determine what you want to track (**red arrow**, in the figure below). By default, the section selected in the editor window is analyzed (this requires you to select a part before analysis). The entire sound may also be tracked. If an entire sound will be analyzed, make sure there are trackable formants across the whole sound. Please see [preparing sounds](Preparing-sounds) for more information. 
 
   4) Determine what you want to write out (**green arrow**). The most useful thing to return are Formant objects, [which allow you to edit formant tracks](https://github.com/santiagobarreda/FastTrack/wiki/Editing-tracks), and Table objects, which allow you to plot your analyses.  
 
