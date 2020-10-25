@@ -8,13 +8,13 @@ You have two options:
 
 ### To Install
 
-  1) Download the folder containing the required scripts. The simplest way [is to go to this page](https://github.com/santiagobarreda/FastTrack), click on the green button and then select download zip file. This will download a file called "FastTrack-master.zip" to your computer. 
+  1) Download the folder containing the required scripts. The simplest way [is to go to this page](https://github.com/santiagobarreda/FastTrack), click on the green button (blue arrow) and then select 'Download ZIP' (red arrow). This will download a file called "FastTrack-master.zip" to your computer. 
 
-<img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/download.png width = 80%>
+<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/download.png width = 50%></p>
 
-  2) Extract the folder from the zip. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat object window.
+  2) Extract the 'Fast Track' folder from the zip file. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat object window.
 
-  2) To change layouts, or if you move the script files, simply run the setup script again. 
+  3) To change layouts, or if you move the script files, simply run the setup script again. 
 
 ### Details
 
