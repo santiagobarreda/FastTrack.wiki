@@ -4,7 +4,7 @@ You have two options:
 
   2) Compact layout: Fast Track functions are visible after clicking the 'Fast Track' button. Adds once click and a tiny delay to each task, but results in a more compact layout (on the right). 
 
-<img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/buttonlayout.png width = 80%>
+<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/buttonlayout.png width = 80%></p>
 
 ### To Install
 
