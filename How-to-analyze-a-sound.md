@@ -29,7 +29,7 @@ I want to make a vowel plot from the formant track below:
 
 <p align = "center"><img src = "https://github.com/santiagobarreda/FastTrack/blob/master/docs/file_analysis_4.png?raw=true" width = 85%></p>
  
-  1)  Select *Table* object in Praat.  
+  1) Select the appropriate *Table* object in Praat.  
 
   2) Select the "Fast Track > Plot formants..." button (**red arrow**). This will open up a menu. 
 
