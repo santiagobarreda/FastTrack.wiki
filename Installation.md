@@ -12,7 +12,9 @@ You have two options:
 
 <p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/download.png width = 50%></p>
 
-  2) Extract the 'Fast Track' folder from the zip file. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. This will add buttons that call Fast Track functions to the bottom of your Praat object window.
+  2) Extract the 'Fast Track' folder from the zip file. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. 
+
+  3) Running a 'setup' script will add buttons that call Fast Track functions to the bottom of your Praat object window. You may not see them appear until you select an appropriate Praat object (e.g. a *Sound* object).
 
   3) To change layouts, or if you move the script files, simply run the setup script again. 
 
