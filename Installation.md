@@ -4,13 +4,13 @@ You have two options:
 
   2) Compact layout: Fast Track functions are visible after clicking the 'Fast Track' button. Adds once click and a tiny delay to each task, but results in a more compact layout (on the right). 
 
-<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/buttonlayout.png width = 80%></p>
+<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/vowelhost/main/FT-wiki/buttonlayout.png width = 80%></p>
 
 ### To Install
 
   1) Download the folder containing the required scripts. The simplest way [is to go to this page](https://github.com/santiagobarreda/FastTrack), click on the green button (blue arrow) and then select 'Download ZIP' (red arrow). This will download a file called "FastTrack-master.zip" to your computer. 
 
-<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/download.png width = 50%></p>
+<p align = "center"><img src = https://raw.githubusercontent.com/santiagobarreda/vowelhost/main/FT-wiki/download.png width = 50%></p>
 
   2) Extract the 'Fast Track' folder from the zip file. Place the Fast Track folder wherever you want it to be, but in a permanent location. Run the Praat script called "setup_compact.praat" or "setup_lazy.praat" found in the 'Fast Track/functions/utils/' folder. 
 
