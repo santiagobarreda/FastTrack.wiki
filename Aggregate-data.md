@@ -12,7 +12,7 @@ Fast Track collects a lot of information about formant patterns across time. It 
   * bottom-left: every category mean, overall. 
   * bottom-right: average formant values every 10% of duration, averaged across talkers. 
 
-<img src="https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/aggregatedata.png" width="700" height="620">
+<p align = "center"><img src="https://raw.githubusercontent.com/santiagobarreda/vowelhost/main/FT-wiki/aggregatedata.png" width="700" height="620"></p>
 
 ### Use
 
