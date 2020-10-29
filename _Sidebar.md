@@ -17,7 +17,7 @@ Folder Analysis
 Tools
 * [Aggregate data](Aggregate-data)
 * [Add buffers to sounds](Add-buffer)
-* [Extract vowel sounds](Extract-vowels-using-TextGrids)
+* [Extract vowels using TextGrids](Extract-vowels-using-TextGrids)
 * [Get coefficients](Get-coefficients)
 
 Details
