@@ -1,10 +1,8 @@
 ***
-**[New functionality as of 10/24/2020, please update!!]**
+**[New functionality as of 10/30/2020, please update!!]**
 ***
 
-```diff
-- **[New functionality as of 10/24/2020, please update!!]** - 
-```
+`#ffffff` 
 
 _The wiki is still being written, so some detail is omitted and some functionality is not covered. More coming soon!_
 
