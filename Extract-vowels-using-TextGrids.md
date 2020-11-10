@@ -31,12 +31,17 @@ All three folders can be the same, or users can use three separate folders for t
 
   * **Segment tier**: Do you want to collect comments from some specific tier? This is optional and ignored if equal to 0.
 
+  * **Comment tier 1**: Optional comment tier.
+
+  * **Comment tier 2**: Another optional comment tier.
+
+  * **Comment tier 3**: Another optional comment tier.
 
 #### Collection Options
 
   * **Select stress**: Collection of vowels can be limited to those with primary or secondary stress. 
 
-  * **Words to skip**: Vowels from any words entered here will be skipped (must be an *exact* match). This let's 'frame' words be skipped (e.g., 'the', 'please say').
+  * **Words to skip**: If a file called 'wordstoskip.csv' is placed in the /dat/ folder, any vowels from words in that file will be skipped. One word should appear per line and must be an *exact* match. This let's 'frame' words be skipped (e.g., 'the', 'please say'). Alternatively, words may be entered directly here (separated by a space). 
 
   * **Buffer**: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please see [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
 
