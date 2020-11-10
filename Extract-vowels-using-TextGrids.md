@@ -2,16 +2,13 @@
 
 </br>
 
-This function will automatically extract vowels from a larger sound filse based on information in TextGrids. It can do this for one file or for an entire folder of files at once. To use this, go to "Fast Track > Tools" in Praat, and then select the option to "Extract vowels with TextGrids. The menu will pop up. 
+This function will automatically extract vowels from a larger sound files based on information in TextGrids. It can do this for one file or for an entire folder of files at once. CSV files will also be generated containing information about the extracted sound and its environment, in addition to files that can then be used to run a folder analysis on the extracted files. 
 
 ### Before running the function (this is important)
 
 This function relies on data in the /dat/ folder for vowel extraction. A file called 'arpabet.csv' contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /day/ folder. Copy the formatting in the "arpabet.csv" file. 
 <br>      
      
-### Options Menu
-![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/extractvowels.png?raw=true)
-
 ### Options
 #### Folder Options
 
