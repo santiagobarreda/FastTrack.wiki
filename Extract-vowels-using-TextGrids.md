@@ -1,15 +1,12 @@
 *[To access the tools, select 'Fast Track > Tools' in Praat.]*
 
-This is out of date! I will update soon, but the instructions on the function form are accurate. 
-
 </br>
 
-This function will automatically extract vowels from a larger sound file based on information in TextGrids. It can do this for one file or for an entire folder of files at once. To use this, go to "Fast Track > Tools" in Praat, and then select the option to "Extract vowels with TextGrids. The following menu will pop up. 
+This function will automatically extract vowels from a larger sound filse based on information in TextGrids. It can do this for one file or for an entire folder of files at once. To use this, go to "Fast Track > Tools" in Praat, and then select the option to "Extract vowels with TextGrids. The menu will pop up. 
 
-### Before closing the options menu (this is important)
+### Before running the function (this is important)
 
-
-When the options form is generated a Strings object called "vowels" will be placed into your Praat objects window. This object contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). All segments with labels included in this Strings object will be extracted from the sound. If you only want a subset of vowels, leave only those in the String object before running the function. If you want to extract segments with other labels, add these to the Strings object. 
+This function relies on data in the /dat/ folder for vowel extraction. A file called 'arpabet.csv' contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /day/ folder. Copy the formatting in the "arpabet.csv" file. 
 <br>      
      
 ### Options Menu
@@ -50,7 +47,10 @@ The outputs are:
 
   * Sound files: wav files named *filename_N*, where N is a four digit number (i.e., 0001, 0002) associated with each vowel. Vowels are numbered sequentially from start to finish and skipped vowels are not numbered. Numbers begin at 0000 for each file.
 
-  * CSV files: Named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds, vowel durations, stress, comments, and more. 
+  * Segmentation information: Named *filename_segmentation_info.csv*. These contain information about the context of the extracted sounds, vowel durations, stress, comments, and more. A file called just 'segmentation_information.csv" contains information about all processed files. 
+
+  * File information: Named *filename_file_information.csv*. These contain information about the extracted sounds to be analyzed. These files can be used to guide a folder analysis. A file called just 'file_information.csv" contains information about all processed files. 
+
 
 ![](https://github.com/santiagobarreda/FastTrack/blob/master/docs/segmentationcsv.png?raw=true)
 
