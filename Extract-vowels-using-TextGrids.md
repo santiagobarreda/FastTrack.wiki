@@ -7,6 +7,8 @@ This function will automatically extract vowels from a larger sound files based 
 ### Before running the function (this is important)
 
 This function relies on the following files found in the /dat/ folder for vowel extraction:
+
+  * If a file called 'wordstoskip.csv' is placed in the /dat/ folder, any vowels from words in that file will be skipped. One word should appear per line and must be an *exact* match. This let's 'frame' words be skipped (e.g., 'the', 'please say'). 
   
   * A file called 'arpabet.csv' contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. 
   
@@ -14,17 +16,19 @@ This function relies on the following files found in the /dat/ folder for vowel 
 
   *  If you are marking stress directly on your vowel labels, indicate the characters used for stress marking in a file called 'stresstoextract.txt', with one marking per line. By default this contains "0 1 2". The function assumes that vowel segments in your TextGrids are labelled XY where X is a vowel marker of any length (e.g., 'AE') and Y is a single-character stress marker (e.g., '1') so that XY is, for example, 'AE1'. 
  
-In the absence of a 'stresstoextract.txt' file, the entire segment labels are matched to the vowels in the "vowelstoextract.csv" file. Alternatively, stress markers can be directly incorporated into the vowel labels specified in "vowelstoextract.csv".   
+In the absence of a 'stresstoextract.txt' file, the entire segment labels in the TextGrid are matched to the vowels in the "vowelstoextract.csv" file. Alternatively, stress markers can be directly incorporated into the vowel labels specified in "vowelstoextract.csv".   
 <br>      
      
 ### Options
 #### Folder Options
 
+The function will 'remember' your settings across operations so be careful!
+
   * **Sound folder**: The path to a folder containing wav files. 
 
-  * **TextGrid folder**: The path to a folder containing TextGrid files. Only wav files with corresponding TextGrid files will be processed. 
+  * **TextGrid folder**: The path to a folder containing TextGrid files. Only wav files with a corresponding TextGrid files will be processed. 
 
-  * **Folder**: this is the output folder for all vowel files and CSV files. 
+  * **Output folder**: this is the output folder for all vowel files and CSV files. 
 
 All three folders can be the same, or users can use three separate folders for the sake of organization.  
   
@@ -34,19 +38,19 @@ All three folders can be the same, or users can use three separate folders for t
 
   * **Word tier**: Which tier has word information? This is optional and ignored if equal to 0.
 
-  * **Segment tier**: Do you want to collect comments from some specific tier? This is optional and ignored if equal to 0.
-
   * **Comment tier 1**: Optional comment tier.
 
   * **Comment tier 2**: Another optional comment tier.
 
   * **Comment tier 3**: Another optional comment tier.
 
+  * **Omit tier**: If anything is written in this tier, any segment in the corresponding interval is skipped.
+
 #### Collection Options
 
   * **Select stress**: Collection of vowels can be limited to those with primary or secondary stress. 
 
-  * **Words to skip**: If a file called 'wordstoskip.csv' is placed in the /dat/ folder, any vowels from words in that file will be skipped. One word should appear per line and must be an *exact* match. This let's 'frame' words be skipped (e.g., 'the', 'please say'). Alternatively, words may be entered directly here (separated by a space). 
+  * **Words to skip**: Words entered here (separated by a space) will be . 
 
   * **Buffer**: Vowels can be 'padded' with an extra bit of sound to allow for analysis right up to the edge of segmental boundaries. Please see [preparing sounds](https://github.com/santiagobarreda/FastTrack/wiki/Preparing-sounds) for more information. If you set this to 0, you will lose the 25 ms on either edge of the segment. 
 
