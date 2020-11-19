@@ -12,7 +12,7 @@ This function relies on the following files found in the /dat/ folder for vowel 
   
   * A file called 'arpabet.csv' contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. 
   
-  *  If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /day/ folder. Copy the formatting in the "arpabet.csv" file. 
+  *  If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /day/ folder. Copy the formatting in the "arpabet.csv" file. If you specify colors and symbols here these can be used for automatic plotting later. 
 
   *  If you are marking stress directly on your vowel labels, indicate the characters used for stress marking in a file called 'stresstoextract.txt', with one marking per line. By default this contains "0 1 2". The function assumes that vowel segments in your TextGrids are labelled XY where X is a vowel marker of any length (e.g., 'AE') and Y is a single-character stress marker (e.g., '1') so that XY is, for example, 'AE1'. 
  
