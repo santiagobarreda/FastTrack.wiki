@@ -12,10 +12,9 @@ This function relies on the following files found in the /dat/ folder for vowel 
   
   *  If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /day/ folder. Copy the formatting in the "arpabet.csv" file. 
 
-  *  If you want to extract only vowels with a specific stress marking place these (one per line) in a file called 'stresstoextract.txt', with one marking per line. By default this contains "0 1 2". The function assumes that vowels are labelled XY where X is a vowel marker of any length (e.g., 'AE') and Y is a single-character stress marker (e.g., '1') so that XY is 'AE1'. 
+  *  If you are marking stress directly on your vowel labels, indicate the characters used for stress marking in a file called 'stresstoextract.txt', with one marking per line. By default this contains "0 1 2". The function assumes that vowel segments in your TextGrids are labelled XY where X is a vowel marker of any length (e.g., 'AE') and Y is a single-character stress marker (e.g., '1') so that XY is, for example, 'AE1'. 
  
-In the absence of a 'stresstoextract.txt' file, the entire segment labels are matched to the vowels in the "vowelstoextract.csv" file. Alternatively, stress markers can be directly incorporated into the vowel labels specified in "vowelstoextract.csv". 
-  
+In the absence of a 'stresstoextract.txt' file, the entire segment labels are matched to the vowels in the "vowelstoextract.csv" file. Alternatively, stress markers can be directly incorporated into the vowel labels specified in "vowelstoextract.csv".   
 <br>      
      
 ### Options
