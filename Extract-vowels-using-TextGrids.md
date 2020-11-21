@@ -10,13 +10,13 @@ This function relies on the following files found in the /dat/ folder for vowel 
 
   * If a file called 'wordstoskip.csv' is placed in the /dat/ folder, any vowels from words in that file will be skipped. One word should appear per line and must be an *exact* match. This let's 'frame' words be skipped (e.g., 'the', 'please say'). 
   
-  * A file called 'arpabet.csv' contains all of the vowels in the commonly-used ARPAbet symbol set (AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. 
+  * A file called 'vowelstoextract_default.csv' contains IPA vowels and all ARPAbet vowels(AA AE AH AO AW AX AY EH ER EY IH IX IY OW OY UH UW UX). By default, all segments with labels included in this csv file will be extracted. 
   
-  *  If you want to extract an alternate set of vowels, place a file called "vowelstoextract.csv" in the /dat/ folder. Copy the formatting in the "arpabet.csv" file. If you specify colors and symbols here these can be used for automatic plotting later. 
+  *  If you want to extract an alternate set of vowels, place a file called 'vowelstoextract.csv' in the /dat/ folder. Copy the formatting in the "vowelstoextract_default.csv" file. If you specify colors and symbols here these can be used for automatic plotting later. 
 
   *  If you are marking stress directly on your vowel labels, indicate the characters used for stress marking in a file called 'stresstoextract.txt', with one marking per line. By default this contains "0 1 2". The function assumes that vowel segments in your TextGrids are labelled XY where X is a vowel marker of any length (e.g., 'AE') and Y is a single-character stress marker (e.g., '1') so that XY is, for example, 'AE1'. 
  
-In the absence of a 'stresstoextract.txt' file, the entire segment labels in the TextGrid are matched to the vowels in the "vowelstoextract.csv" file. Alternatively, stress markers can be directly incorporated into the vowel labels specified in "vowelstoextract.csv".   
+If you indicate that you are not marking stress on your vowels, the entire segment labels in the TextGrids are matched to the vowels in the appropriate vowelstoextract file. Alternatively, stress markers canould be directly incorporated into the vowel labels specified in vowelstoextract.   
 <br>      
      
 ### Options
@@ -48,7 +48,9 @@ All three folders can be the same, or users can use three separate folders for t
 
 #### Collection Options
 
-  * **Select stress**: Collection of vowels can be limited to those with primary or secondary stress. 
+  * **Stress**: Check this box if stress is marked directly on vowels. If not, the entire segment label will be matched. 
+
+  * **Stress to extract**: You can manually override stress markers here, separated by a space.  
 
   * **Words to skip**: Words entered here (separated by a space) will be . 
 
