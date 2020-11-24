@@ -12,7 +12,9 @@ File Analysis
 Folder Analysis
 * [Preparing sounds](Preparing-sounds)
 * [How to analyze folder](How-to-analyze-a-folder)
+* [Fixing Errors](Fixing-Errors)
 * [Edit Folder](Edit-folder)
+
 
 Tools
 * [Aggregate data](Aggregate-data)
