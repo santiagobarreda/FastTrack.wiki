@@ -1,6 +1,8 @@
 ***
-**[New functionality as of 12/18/2020, please update!!]**
 ***
+Please cite:
+Barreda, S. (2021). Fast Track: fast (nearly) automatic formant-tracking using Praat. Linguistics Vanguard, 7(1). https://doi.org/10.1515/lingvan-2020-0051
+******
 
 
 _The wiki is still being written, so some detail is omitted and some functionality is not covered. More coming soon!_
