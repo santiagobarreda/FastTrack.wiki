@@ -40,6 +40,20 @@ The *images_comparison* folder contains images comparing the analyses for each s
 
 #### csvs
 
+The *csvs* folder contains csv files representing the 'winning' analysis in tabular form. Estimated formant frequencies are always written out. These columns are named 'fN' for formant number 'N'. Time, expressed in seconds, is also always written out. The use can select which other information gets written out by selecting the "Set Options" from the Praat window. Then at the bottom of the window select the "CSV output" menu and select "Switch Options". In this option menu you can choose to output or omit:
+
+ * formant bandwidths. These are named 'bN' for formant number N.
+ * predicted formants. These are named 'fNp' for formant number N.
+ * pitch ('f0').
+ * intensity.
+ * harmonicity.
+ * normalized time (normalized time = (end time - start time) / duration).
+
+The setting determined with respect to csv output are saved in a text files and remembered across sessions.
+
+
+
+
 #### formants_winners
 
 #### images_winners
