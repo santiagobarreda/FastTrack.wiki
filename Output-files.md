@@ -80,7 +80,7 @@ So, imagine that you run an analysis with 12 steps and 4 formants. The file woul
 
 #### processed_data
 
-Processed/aggregated data gets put in this folder. Right now files called 'aggregated_data.csv' and 'coefficients.csv' are created by default. I will add more information about those files soon. 
+Processed/aggregated data gets put in this folder. Right now files called 'aggregated_data.csv' ([see here for more information](Aggregated-data)) and 'coefficients.csv' are created by default ([see here for more information](Get-coefficients)). 
 
 #### formants_edited
 
