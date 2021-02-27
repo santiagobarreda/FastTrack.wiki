@@ -20,16 +20,18 @@ Fast Track collects a lot of information about formant patterns across time. It 
   
 ### Output
 
-  A CSV file is created as below. Each row represents a single sound file. Formant measurements vary across columns. These are named "FXY", where X represents the formant number and Y represents the temporal bin. So, F12 represents the second measurement for F1 and F21 represents the first measurement for F2.    
+A CSV file is created as below. Each row represents a single sound file. Formant measurements vary across columns. These are named "FXY", where X represents the formant number and Y represents the temporal bin. So, F12 represents the second measurement for F1 and F21 represents the first measurement for F2.    
 
-file
-f0
-duration
-label
-group
-color
-number
-cutoff
+Other data columns are: 
+
+* file - the filename of the file represented by the row. 
+* f0 - average f0 for sound. 
+* duration - total duration of sound in milliseconds (minus buffer? I need to check). 
+* label - a label that will be used for plotting. This is filled automatically using information in the *file_information.csv* file, or can be changed manually. 
+* group - used for plotting. This is filled automatically using information in the *file_information.csv* file, or can be changed manually. 
+* color - used for plotting. This is filled automatically using information in the *file_information.csv* file, or can be changed manually. Use Praat colors or RBG values as accepted by Praat. 
+* number - used for plotting. Makes disgnosing errors easy by plotting numbers corresponding to the number of the file in the *file_information.csv* file. 
+* cutoff - The maximum formant cutoff used for the analysis. 
 
 
 
