@@ -41,7 +41,7 @@ At this stage Fast Track *reads* from the 'winners.csv' file. You can overwrite 
 
 #### csvs
 
-The *csvs* folder contains csv files representing the 'winning' analysis in tabular form. Estimated formant frequencies are always written out. These columns are named 'fN' for formant number 'N'. Time, expressed in seconds, is also always written out. The use can select which other information gets written out by selecting the "Set Options" from the Praat window. Then at the bottom of the window select the "CSV output" menu and select "Switch Options". In this option menu you can choose to output or omit:
+The *csvs* folder contains csv files representing the 'winning' analysis in tabular form. Estimated formant frequencies are always written out. These columns are named 'fN' for formant number 'N'. Time (expressed in seconds) is also always written out. The user can select which other information gets written out by default by following the process [outlined here])(Options). You can choose to output or omit:
 
  * formant bandwidths. These are named 'bN' for formant number N.
  * predicted formants. These are named 'fNp' for formant number N.
