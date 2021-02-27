@@ -17,9 +17,7 @@ The folders contain information related to the stage of analysis when they are c
 
 ## Track formants
 
-#### File information
-
-A file will be created called 'file_information.csv'. This file will contain information about the sound files being analyzed. If you extracted sounds form a TextGrid using the functions in Fast Track, then this is made for you already. This file contains 5 columns: file number, file name, label, group, and color. The last three are just for plotting. If you set these up to contain colors or IPA labels, Fast Track will use the information in this file to make nice plots for you when the folder analysis finishes. 
+In this stage a file will be created called 'file_information.csv'. This file will contain information about the sound files being analyzed. If you extracted sounds form a TextGrid using the functions in Fast Track, then this is made for you already. This file contains 5 columns: file number, file name, label, group, and color. The last three are just for plotting. If you set these up to contain colors or IPA labels, Fast Track will use the information in this file to make nice plots for you when the folder analysis finishes. 
 
 #### formants
 
@@ -29,14 +27,17 @@ The *formants* folder contains the Praat formant analysis objects saves as plain
 
 The *info* folder contain the log files detailing the analysis carried out for each file. The folder and log files are created not but are updated as the analysis proceeds. The structure of the [log files is explained here](Log-Files) 
 
-
 ## Select Formants
+
+At this stage a file will be created called 'winners.csv'. This file indicates which is the best analysis according to Fast Track. The 'winner' column indicates the best single analysis for all formants, and the columns named 'fN' indicate the winner for formant N. I don't think the edit column does anything, I should probably get rid of it. 
 
 #### images_comparison
 
 The *images_comparison* folder contains images comparing the analyses for each sound. The naming convention is 'filename_comparison.png'. These files tend to be 1-2 MB each. If you have a large amount of files, (> 2000 ?) you may not want this much data for this analysis. I am going to add a function that generates these after for a subset of analyses. For an explanation of the way the figures should be interpreted, [please see this page](plots). 
 
 ## Get Winners
+
+At this stage Fast Track *reads* from the 'winners.csv' file. You can overwrite it manually and run (or re-run) this step without re-analyzing the sounds. 
 
 #### csvs
 
@@ -51,18 +52,29 @@ The *csvs* folder contains csv files representing the 'winning' analysis in tabu
 
 The setting determined with respect to csv output are saved in a text files and remembered across sessions.
 
-
-
-
 #### formants_winners
+
+The *formants_winners* folder contains **copies** of the 'winning' analyses as read from the 'winners.csv' file. The naming convention is 'filename_winner_.Formant'.   
 
 #### images_winners
 
+The *images_winners* folder contains images of only the winning analyses from the 'winners.csv' file. The naming convention is 'filename_winner_.Formant'.   
+
 #### infos_aggregated
+
+Aggregated data gets put in this folder. Right now files called 'aggregated_data.csv' and 'coefficients.csv' are created by default. I will add more information about those files soon. 
 
 #### regression_infos
 
-####
+This folder contains detailed information about the regressions carried out for each file. The naming information for each file is 'filename.txt'. Inside the file, the first 3 lines give basic information about the analysis. The file then gives the following repeating information for each analysis step:
+
+ * residual error regression for F1, F2, F3 (F4)
+ * F1: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
+ * F2: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
+ * F3: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
+ * (F4: coefficient1, coefficient2 , coefficient3 , ... , coefficientN)  
+
+So, imagine that you run an analysis with 12 steps and 4 formants. The file would be 63 lines long. The first three lines would be basic information, then there would be 12 groups of 5 lines, each indicating first the errors and then the regression coefficients for each analysis considered. This information may be useful to consider the winning analysis or alternative analysis quickly and without having to refit regression models. 
 
 ## Editing and Aggregation
 
