@@ -62,13 +62,13 @@ The *images_winners* folder contains images of only the winning analyses from th
 
 #### infos_aggregated
 
-Aggregated data gets put in this folder. Right now files called 'aggregated_data.csv' and 'coefficients.csv' are created by default. I will add more information about those files soon. 
+I use the files in here to speed up some other processes. This info may be useful to people but only to extend Fast Track so I will get to it later (but email me if you really want to know).
 
 #### regression_infos
 
 This folder contains detailed information about the regressions carried out for each file. The naming information for each file is 'filename.txt'. Inside the file, the first 3 lines give basic information about the analysis. The file then gives the following repeating information for each analysis step:
 
- * residual error regression for F1, F2, F3 (F4)
+ * residual error of regression: F1, F2, F3 (F4)
  * F1: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
  * F2: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
  * F3: coefficient1, coefficient2 , coefficient3 , ... , coefficientN  
@@ -80,9 +80,15 @@ So, imagine that you run an analysis with 12 steps and 4 formants. The file woul
 
 #### processed_data
 
+Processed/aggregated data gets put in this folder. Right now files called 'aggregated_data.csv' and 'coefficients.csv' are created by default. I will add more information about those files soon. 
+
 #### formants_edited
 
+Any winning formant files that you put in here will be edited and copies will remain in here. Redundant copies are kept of all files so that any change can be undone and recreated. 
+
 #### images_edited
+
+If you do manually edit any formant tracks, new images will be created for the data and placed in here.
 
 
 
