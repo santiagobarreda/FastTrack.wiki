@@ -1,4 +1,4 @@
-Options can be changed by clicking on 'Fast Track > Change options'. Many settings can be overridden by the individual function calls. Also, some settings (such as working directory) are remembered across uses. 
+Options can be changed by clicking on 'Fast Track > Set options'. Many settings can be overridden by the individual function calls. Also, some settings (such as working directory) are remembered across uses. 
 
   There are three types of settings, edited in different menus. To change between settings menus, change the 'Menu' at the bottom of the options dialog box and then click 'Switch Options' immediately below. The options menus are:  
   
