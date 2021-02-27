@@ -23,7 +23,7 @@ Tools
 * [Get coefficients](Get-coefficients)
 
 Details
-* [Outputs files](Output-files)
+* [Output files](Output-files)
 * [Plots](Plots)
 * [Getting a Good Analysis](getting-a-good-analysis)
 * [Technical Details](Technical-details)
