@@ -23,8 +23,9 @@ Tools
 * [Get coefficients](Get-coefficients)
 
 Details
+* [Outputs files](Output-files)
+* [Plots](Plots)
 * [Getting a Good Analysis](getting-a-good-analysis)
-* [Data Outputs](Data-outputs)
 * [Technical Details](Technical-details)
 
 [Bugs](Bugs)
