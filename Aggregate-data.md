@@ -21,5 +21,17 @@ Fast Track collects a lot of information about formant patterns across time. It 
 ### Output
 
   A CSV file is created as below. Each row represents a single sound file. Formant measurements vary across columns. These are named "FXY", where X represents the formant number and Y represents the temporal bin. So, F12 represents the second measurement for F1 and F21 represents the first measurement for F2.    
+
+file
+f0
+duration
+label
+group
+color
+number
+cutoff
+
+
+
   
 ![](https://raw.githubusercontent.com/santiagobarreda/FastTrack/master/docs/aggregatecsv.png)
