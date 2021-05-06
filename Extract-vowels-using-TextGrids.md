@@ -48,7 +48,7 @@ All three folders can be the same, or users can use three separate folders for t
 
 #### Collection Options
 
-  * **Stress**: Check this box if stress is marked directly on vowels. If not, the entire segment label will be matched. 
+  * **Stress**: Check this box if stress is marked in the vowel tier using a single symbol to the right of the vowel labels. For example, your labels might be "AO1" where "AO" is the vowel label and 1 is the stress label. If stress is not marked in this way or if stress is marked using a different symbol (as in a vs á) do not check this box, and the entire segment label will be matched. 
 
   * **Stress to extract**: You can manually override stress markers here, separated by a space.  
 
