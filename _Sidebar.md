@@ -26,6 +26,7 @@ Details
 * [Output files](Output-files)
 * [Plots](Plots)
 * [Getting a Good Analysis](getting-a-good-analysis)
+* [Heuristics](Heuristics)
 * [Technical Details](Technical-details)
 
 [Bugs](Bugs)
