@@ -36,7 +36,7 @@ Options can be changed by clicking on 'Fast Track > Set options'. Many settings 
 
   ### Heuristics
 
-Heuristics can be turned on/off, and modified with this menu. These heuristics add a penalty to analyses that violate them, thereby making them less likely to be selected. Heuristics are implemented in a very primitive manner: if a rule is broken, a penalty of 10000 is added to the error for the track. This takes the analysis out of contention unless all analyses are penalized, and makes it easy to see which analyses were penalized for violating a heuristic. I will make this better at some point. 
+Heuristics can be turned on/off, and modified with this menu. These heuristics add a penalty to analyses that violate them, thereby making them less likely to be selected. Heuristics are implemented in a very primitive manner: if a rule is broken, a penalty of 10000 is added to the error for the track. This takes the analysis out of contention unless all analyses are penalized, and makes it easy to see which analyses were penalized for violating a heuristic. For more information about the heuristics (see this page)[https://github.com/santiagobarreda/FastTrack/wiki/Heuristics].
 
 The heuristics are:
 
