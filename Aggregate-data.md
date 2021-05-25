@@ -3,7 +3,7 @@
 *[To access the tools, select 'Fast Track > Tools' in Praat.]*
 
 
-Fast Track collects a lot of information about formant patterns across time. It may be too much for some purposes. After a folder analysis is carried out, this function will aggregate formant information from all files into a single CSV files. Calculating average values from the many small measurements makes it way more likely that these will be reliable, and allows for many different presentations of the same data without having to re-measure anything.
+Fast Track collects a lot of information about formant patterns across time. It may be *too much* for some purposes. After a folder analysis is carried out, this function will aggregate formant information from all winning analyses into a single CSV files. This is done by finding average/median values within some rangoe of time, e.g., 20-40% of the vowel, rather than picking a single measurement to represent that time point. Calculating average values from many small measurements makes it more likely that these will be reliable, and allows for many different presentations of the same data without having to re-measure anything.
 
   Below are four different presentations of the same data:  
 
@@ -16,7 +16,7 @@ Fast Track collects a lot of information about formant patterns across time. It 
 
 ### Use
 
-  The user determines the number of formants to collect and the number of equally-sized temporal bins. For example, the default of five bins returns median (or average) formant values collected for the first 20% of the vowel, then from 20-40%, from 40-60%, and so on, for each formant. In the image above, I asked for 10 temporal bins. Vowel durations and average f0 is also collected. More information could easily also be collected by modifying the script directly (/tools/aggregate.praat). 
+  The user determines the number of formants to collect and the number of equally-sized temporal bins. For example, the default of five bins returns median (or average) formant values collected for the first 20% of the vowel, then from 20-40%, from 40-60%, and so on, for each formant. In the image above, I asked for 10 temporal bins. Vowel durations and average f0 are also collected. More information could easily also be collected by modifying the script directly (/tools/aggregate.praat). 
   
 ### Output
 
