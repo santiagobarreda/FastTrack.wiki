@@ -8,6 +8,7 @@ File Analysis
 * [How to analyze a sound](How-to-analyze-a-sound)
 * [Editing Tracks](Editing-tracks)
 * [Making vowel plots](Making-vowel-plots)
+* [Automation](Automation)
 
 Folder Analysis
 * [Preparing sounds](Preparing-sounds)
